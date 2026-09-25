@@ -463,8 +463,6 @@ export function ProcessSection() {
                 );
               })}
             </ol>
-
-            
           </div>
         </div>
       </Container>

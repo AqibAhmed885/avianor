@@ -1,17 +1,9 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { siteConfig } from "@/lib/site-config";
 import { buildMetadata } from "@/lib/metadata";
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-manrope",
-  weight: ["400", "500", "600", "700", "800"],
-});
 
 export const metadata: Metadata = buildMetadata({
   title: "Avianor Engineering | Aircraft Modifications and Avionics Solutions",
@@ -38,7 +30,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={manrope.variable}>
+    <html lang="en">
       <head>
         <script
           type="application/ld+json"
