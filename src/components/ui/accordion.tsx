@@ -63,4 +63,3 @@ export function Accordion({ items, className }: AccordionProps) {
     </div>
   );
 }
-

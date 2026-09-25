@@ -29,4 +29,3 @@ export interface Product {
   relatedServiceSlugs: string[];
   metaDescription: string;
 }
-

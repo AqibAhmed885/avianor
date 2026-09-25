@@ -73,17 +73,26 @@ describe("Contact form validation schema", () => {
   });
 
   it("rejects invalid email", () => {
-    const result = contactSchema.safeParse({ ...validPayload, email: "not-an-email" });
+    const result = contactSchema.safeParse({
+      ...validPayload,
+      email: "not-an-email",
+    });
     expect(result.success).toBe(false);
   });
 
   it("rejects message shorter than 20 characters", () => {
-    const result = contactSchema.safeParse({ ...validPayload, message: "Too short" });
+    const result = contactSchema.safeParse({
+      ...validPayload,
+      message: "Too short",
+    });
     expect(result.success).toBe(false);
   });
 
   it("rejects missing consentGiven", () => {
-    const result = contactSchema.safeParse({ ...validPayload, consentGiven: "false" });
+    const result = contactSchema.safeParse({
+      ...validPayload,
+      consentGiven: "false",
+    });
     expect(result.success).toBe(false);
   });
 
@@ -99,8 +108,10 @@ describe("Contact form validation schema", () => {
   });
 
   it("rejects empty requestedService", () => {
-    const result = contactSchema.safeParse({ ...validPayload, requestedService: "" });
+    const result = contactSchema.safeParse({
+      ...validPayload,
+      requestedService: "",
+    });
     expect(result.success).toBe(false);
   });
 });
-

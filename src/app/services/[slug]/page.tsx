@@ -9,6 +9,7 @@ import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { ServiceCard } from "@/components/ui/service-card";
 import { ProcessStep } from "@/components/ui/process-step";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 import {
   services,
   getServiceBySlug,
@@ -29,7 +30,9 @@ export function generateStaticParams() {
 
 /* ─── Metadata ───────────────────────────────────────────────────────────── */
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
 
@@ -96,30 +99,14 @@ export default async function ServicePage({ params }: PageProps) {
       </div>
 
       {/* ── Page Header ────────────────────────────────────────────────── */}
-      <section
-        className="relative overflow-hidden bg-brand-midnight py-16 sm:py-24"
-        aria-labelledby="service-page-heading"
-      >
-        {/* Decorative grid overlay */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-hero-grid opacity-20"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10">
-          <div className="max-w-3xl">
-            <h1
-              id="service-page-heading"
-              className="mb-4 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl"
-            >
-              {service.title}
-            </h1>
-            <p className="text-lg leading-relaxed text-blue-100/80">
-              {service.tagline}
-            </p>
-          </div>
-        </Container>
-      </section>
+      <InnerPageHero
+        id="service-page-heading"
+        label="Engineering Service"
+        title={service.title}
+        description={service.tagline}
+        imageSrc="/images/heroes/services.jpg"
+        imageAlt={`Aircraft engineering service for ${service.shortTitle}`}
+      />
 
       {/* ── Overview ───────────────────────────────────────────────────── */}
       <section
@@ -183,7 +170,7 @@ export default async function ServicePage({ params }: PageProps) {
 
           <ul
             className="grid gap-5 sm:grid-cols-2"
-           
+
             aria-label="Core engineering capabilities"
           >
             {service.capabilities.map((cap) => (
@@ -290,7 +277,7 @@ export default async function ServicePage({ params }: PageProps) {
 
             <ul
               className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
-             
+
               aria-label="Related engineering services"
             >
               {relatedServices.slice(0, 3).map((rel) => (

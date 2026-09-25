@@ -33,10 +33,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
               itemType="https://schema.org/ListItem"
             >
               {index === 0 ? (
-                <Home
-                  className="h-3.5 w-3.5 text-body/40"
-                  aria-hidden="true"
-                />
+                <Home className="h-3.5 w-3.5 text-body/40" aria-hidden="true" />
               ) : (
                 <ChevronRight
                   className="h-3.5 w-3.5 text-body/30"
@@ -68,4 +65,3 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
     </nav>
   );
 }
-

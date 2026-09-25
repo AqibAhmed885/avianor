@@ -124,4 +124,3 @@ export function IconRenderer({ name, ...props }: IconRendererProps) {
   }
   return <Icon {...props} />;
 }
-

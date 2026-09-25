@@ -37,4 +37,3 @@ export interface ServiceCategory {
   title: string;
   services: Service[];
 }
-

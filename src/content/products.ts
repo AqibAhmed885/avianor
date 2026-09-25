@@ -5,7 +5,8 @@ export const products: Product[] = [
     slug: "avionics-wiring-harnesses",
     title: "Avionics Wiring Harnesses",
     shortTitle: "Wiring Harnesses",
-    tagline: "Custom wiring harnesses designed and fabricated to drawing-controlled standards",
+    tagline:
+      "Custom wiring harnesses designed and fabricated to drawing-controlled standards",
     overview:
       "Avianor Engineering designs and fabricates custom avionics wiring harnesses for aircraft modification, integration, and repair projects. Harnesses are produced against engineering drawings with controlled revision, appropriate materials, and professional finishing including looming, labeling, and termination.",
     iconName: "Cable",
@@ -19,41 +20,50 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Drawing-Controlled Design",
-        description: "All harnesses designed to engineering drawings with controlled revision history.",
+        description:
+          "All harnesses designed to engineering drawings with controlled revision history.",
       },
       {
         title: "Material Selection",
-        description: "Appropriate wire types, insulation, and connector materials selected for aircraft application.",
+        description:
+          "Appropriate wire types, insulation, and connector materials selected for aircraft application.",
       },
       {
         title: "Professional Termination",
-        description: "Connectors, pins, and terminations assembled to manufacturer and applicable technical standard specifications.",
+        description:
+          "Connectors, pins, and terminations assembled to manufacturer and applicable technical standard specifications.",
       },
       {
         title: "Looming and Labeling",
-        description: "Harnesses finished with appropriate sleeving, lacing, and conductor labeling.",
+        description:
+          "Harnesses finished with appropriate sleeving, lacing, and conductor labeling.",
       },
       {
         title: "Testing",
-        description: "Continuity, insulation, and functional testing performed before delivery.",
+        description:
+          "Continuity, insulation, and functional testing performed before delivery.",
       },
     ],
     configOptions: [
       {
         label: "Wire Gauge and Type",
-        description: "Specified per circuit load, aircraft type, and applicable documentation.",
+        description:
+          "Specified per circuit load, aircraft type, and applicable documentation.",
       },
       {
         label: "Connector Types",
-        description: "MIL-spec, aviation-grade, and commercial connectors available depending on application.",
+        description:
+          "MIL-spec, aviation-grade, and commercial connectors available depending on application.",
       },
       {
         label: "Length and Routing",
-        description: "Harness length, branching, and breakout positions defined per installation drawings.",
+        description:
+          "Harness length, branching, and breakout positions defined per installation drawings.",
       },
       {
         label: "Shielding",
-        description: "Shielded or unshielded construction specified per signal type and EMI requirements.",
+        description:
+          "Shielded or unshielded construction specified per signal type and EMI requirements.",
       },
     ],
     engineeringProcess:
@@ -70,7 +80,8 @@ export const products: Product[] = [
     slug: "aircraft-electrical-panels",
     title: "Aircraft Electrical Panels",
     shortTitle: "Electrical Panels",
-    tagline: "Custom electrical and circuit-breaker panels fabricated to engineering specifications",
+    tagline:
+      "Custom electrical and circuit-breaker panels fabricated to engineering specifications",
     overview:
       "Avianor Engineering designs and fabricates custom aircraft electrical panels, circuit-breaker panels, and control panels for modification and integration projects. Panels are manufactured to engineering drawings with dimensional inspection and appropriate finish.",
     iconName: "LayoutPanel",
@@ -83,29 +94,35 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Custom Panel Design",
-        description: "Panel design to drawing-controlled standards appropriate to the aircraft and modification scope.",
+        description:
+          "Panel design to drawing-controlled standards appropriate to the aircraft and modification scope.",
       },
       {
         title: "Fabrication",
-        description: "Sheet-metal and machined panel fabrication with appropriate finish.",
+        description:
+          "Sheet-metal and machined panel fabrication with appropriate finish.",
       },
       {
         title: "Circuit-Breaker Integration",
-        description: "Circuit breaker and switch installation per engineering documentation.",
+        description:
+          "Circuit breaker and switch installation per engineering documentation.",
       },
       {
         title: "Wiring",
-        description: "Panel wiring to engineering drawings with labeled conductors.",
+        description:
+          "Panel wiring to engineering drawings with labeled conductors.",
       },
       {
         title: "Inspection",
-        description: "Dimensional inspection and visual verification against drawings.",
+        description:
+          "Dimensional inspection and visual verification against drawings.",
       },
     ],
     configOptions: [
       {
         label: "Panel Material",
-        description: "Aluminum alloy or other materials per drawing specification.",
+        description:
+          "Aluminum alloy or other materials per drawing specification.",
       },
       {
         label: "Finish",
@@ -113,7 +130,8 @@ export const products: Product[] = [
       },
       {
         label: "Circuit Breaker Layout",
-        description: "Circuit breaker positions and ratings per engineering documentation.",
+        description:
+          "Circuit breaker positions and ratings per engineering documentation.",
       },
       {
         label: "Labeling",
@@ -126,7 +144,10 @@ export const products: Product[] = [
       "Dimensional inspection and visual verification are performed. Panels are delivered with applicable inspection records and documentation.",
     disclaimer:
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
-    relatedServiceSlugs: ["aircraft-parts-manufacturing", "avionics-repair-wiring"],
+    relatedServiceSlugs: [
+      "aircraft-parts-manufacturing",
+      "avionics-repair-wiring",
+    ],
     metaDescription:
       "Avianor Engineering designs and fabricates custom aircraft electrical and circuit-breaker panels for modification and integration programs.",
   },
@@ -134,7 +155,8 @@ export const products: Product[] = [
     slug: "equipment-mounting-solutions",
     title: "Equipment Mounting Solutions",
     shortTitle: "Equipment Mounting",
-    tagline: "Custom brackets, racks, and mounting hardware for aircraft equipment integration",
+    tagline:
+      "Custom brackets, racks, and mounting hardware for aircraft equipment integration",
     overview:
       "Avianor Engineering designs and fabricates custom equipment mounting hardware for aircraft avionics, medical equipment, and mission systems. Solutions are engineered to drawing-controlled standards with structural interface considerations appropriate to the aircraft and installation.",
     iconName: "Wrench",
@@ -147,7 +169,8 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Custom Bracket Design",
-        description: "Engineering of mounting brackets tailored to specific equipment and aircraft structural interfaces.",
+        description:
+          "Engineering of mounting brackets tailored to specific equipment and aircraft structural interfaces.",
       },
       {
         title: "Equipment Rack Fabrication",
@@ -155,11 +178,13 @@ export const products: Product[] = [
       },
       {
         title: "Structural Interface Consideration",
-        description: "Review of aircraft structural attachment points and load requirements during design.",
+        description:
+          "Review of aircraft structural attachment points and load requirements during design.",
       },
       {
         title: "Material Selection",
-        description: "Material selection appropriate to load requirements and aircraft environment.",
+        description:
+          "Material selection appropriate to load requirements and aircraft environment.",
       },
       {
         title: "Inspection",
@@ -169,15 +194,18 @@ export const products: Product[] = [
     configOptions: [
       {
         label: "Material",
-        description: "Aluminum, steel, or composite materials per design requirements.",
+        description:
+          "Aluminum, steel, or composite materials per design requirements.",
       },
       {
         label: "Finish",
-        description: "Corrosion protection and finish appropriate to aircraft environment.",
+        description:
+          "Corrosion protection and finish appropriate to aircraft environment.",
       },
       {
         label: "Interface Type",
-        description: "Bolted, riveted, or bonded attachment as determined by structural requirements.",
+        description:
+          "Bolted, riveted, or bonded attachment as determined by structural requirements.",
       },
     ],
     engineeringProcess:
@@ -186,7 +214,10 @@ export const products: Product[] = [
       "Components are dimensionally inspected against drawings. Documentation and traceability are provided appropriate to the project.",
     disclaimer:
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
-    relatedServiceSlugs: ["aircraft-parts-manufacturing", "air-ambulance-solutions"],
+    relatedServiceSlugs: [
+      "aircraft-parts-manufacturing",
+      "air-ambulance-solutions",
+    ],
     metaDescription:
       "Avianor Engineering designs and fabricates custom equipment mounting solutions — brackets, racks, and hardware for aircraft avionics and mission equipment integration.",
   },
@@ -194,7 +225,8 @@ export const products: Product[] = [
     slug: "avionics-test-benches",
     title: "Avionics Test Bench Solutions",
     shortTitle: "Test Bench Solutions",
-    tagline: "Custom test benches and diagnostic tooling for avionics evaluation and harness testing",
+    tagline:
+      "Custom test benches and diagnostic tooling for avionics evaluation and harness testing",
     overview:
       "Avianor Engineering designs and builds custom avionics test benches tailored to specific equipment, interface, and test requirements. Solutions range from simple harness-continuity fixtures to multi-interface system test platforms.",
     iconName: "MonitorCog",
@@ -207,11 +239,13 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Custom Bench Design",
-        description: "Test bench architecture designed to specific equipment-under-test and interface requirements.",
+        description:
+          "Test bench architecture designed to specific equipment-under-test and interface requirements.",
       },
       {
         title: "Interface Simulation",
-        description: "Aircraft electrical environment simulation for bench testing.",
+        description:
+          "Aircraft electrical environment simulation for bench testing.",
       },
       {
         title: "Breakout Boxes",
@@ -229,15 +263,18 @@ export const products: Product[] = [
     configOptions: [
       {
         label: "Interface Configuration",
-        description: "Defined by the equipment-under-test connector types and signal requirements.",
+        description:
+          "Defined by the equipment-under-test connector types and signal requirements.",
       },
       {
         label: "Power Distribution",
-        description: "Power feeds and circuit protection matched to equipment requirements.",
+        description:
+          "Power feeds and circuit protection matched to equipment requirements.",
       },
       {
         label: "Measurement Interfaces",
-        description: "Instrumentation interfaces as required for the test program.",
+        description:
+          "Instrumentation interfaces as required for the test program.",
       },
     ],
     engineeringProcess:
@@ -254,7 +291,8 @@ export const products: Product[] = [
     slug: "breakout-interface-boxes",
     title: "Breakout and Interface Boxes",
     shortTitle: "Breakout and Interface Boxes",
-    tagline: "Custom connector access and signal interface boxes for test and integration",
+    tagline:
+      "Custom connector access and signal interface boxes for test and integration",
     overview:
       "Avianor Engineering designs and fabricates custom breakout boxes and interface boxes for aircraft and avionics test programs. Solutions provide connector access, signal distribution, and monitoring points for troubleshooting and acceptance testing.",
     iconName: "Network",
@@ -267,25 +305,30 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Connector Access",
-        description: "Breakout boxes providing access to individual connector pins for monitoring and testing.",
+        description:
+          "Breakout boxes providing access to individual connector pins for monitoring and testing.",
       },
       {
         title: "Signal Distribution",
-        description: "Signal routing and distribution panels for interface testing.",
+        description:
+          "Signal routing and distribution panels for interface testing.",
       },
       {
         title: "Custom Interface",
-        description: "Interface boxes designed to replicate or extend specific aircraft connector configurations.",
+        description:
+          "Interface boxes designed to replicate or extend specific aircraft connector configurations.",
       },
     ],
     configOptions: [
       {
         label: "Connector Type",
-        description: "Matched to the target avionics equipment and aircraft connector specification.",
+        description:
+          "Matched to the target avionics equipment and aircraft connector specification.",
       },
       {
         label: "Enclosure",
-        description: "Bench-mounted or hand-held enclosures depending on application.",
+        description:
+          "Bench-mounted or hand-held enclosures depending on application.",
       },
     ],
     engineeringProcess:
@@ -302,7 +345,8 @@ export const products: Product[] = [
     slug: "medical-equipment-mounting",
     title: "Medical Equipment Mounting Hardware",
     shortTitle: "Medical Equipment Mounting",
-    tagline: "Engineered mounting hardware for aircraft medical equipment integration",
+    tagline:
+      "Engineered mounting hardware for aircraft medical equipment integration",
     overview:
       "Avianor Engineering designs and fabricates mounting hardware for medical equipment integration in air ambulance and medevac aircraft. Hardware is engineered to the specific aircraft structure and medical equipment requirements on a project-specific basis.",
     iconName: "HeartPulse",
@@ -315,25 +359,30 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Stretcher Interface Hardware",
-        description: "Structural mounting hardware for stretcher systems compatible with the aircraft floor structure.",
+        description:
+          "Structural mounting hardware for stretcher systems compatible with the aircraft floor structure.",
       },
       {
         title: "Equipment Mounting Brackets",
-        description: "Custom brackets for medical monitors, ventilators, and infusion equipment.",
+        description:
+          "Custom brackets for medical monitors, ventilators, and infusion equipment.",
       },
       {
         title: "Structural Review",
-        description: "Coordination with aircraft structural data during design.",
+        description:
+          "Coordination with aircraft structural data during design.",
       },
     ],
     configOptions: [
       {
         label: "Aircraft Type",
-        description: "Hardware dimensioned to specific aircraft floor structure and interior envelope.",
+        description:
+          "Hardware dimensioned to specific aircraft floor structure and interior envelope.",
       },
       {
         label: "Equipment",
-        description: "Mounting designed to specific medical equipment dimensions and interface requirements.",
+        description:
+          "Mounting designed to specific medical equipment dimensions and interface requirements.",
       },
     ],
     engineeringProcess:
@@ -342,7 +391,10 @@ export const products: Product[] = [
       "Hardware is inspected against drawings and delivered with applicable documentation.",
     disclaimer:
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
-    relatedServiceSlugs: ["air-ambulance-solutions", "spectrum-aeromed-integration"],
+    relatedServiceSlugs: [
+      "air-ambulance-solutions",
+      "spectrum-aeromed-integration",
+    ],
     metaDescription:
       "Avianor Engineering designs and fabricates aircraft medical equipment mounting hardware for air ambulance and medevac aircraft conversions.",
   },
@@ -350,7 +402,8 @@ export const products: Product[] = [
     slug: "aircraft-modification-kits",
     title: "Aircraft Modification Kits",
     shortTitle: "Modification Kits",
-    tagline: "Engineered component kits supporting aircraft modification programs",
+    tagline:
+      "Engineered component kits supporting aircraft modification programs",
     overview:
       "Avianor Engineering designs and assembles engineering modification kits supporting aircraft modification programs. Kits are assembled against defined component lists with appropriate documentation for the installation scope.",
     iconName: "PackageOpen",
@@ -363,21 +416,25 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Component Engineering",
-        description: "Component selection and design appropriate to the modification scope.",
+        description:
+          "Component selection and design appropriate to the modification scope.",
       },
       {
         title: "Kit Assembly",
-        description: "Components assembled and documented per the modification kit definition.",
+        description:
+          "Components assembled and documented per the modification kit definition.",
       },
       {
         title: "Documentation",
-        description: "Kit lists, drawing references, and applicable documentation included with delivery.",
+        description:
+          "Kit lists, drawing references, and applicable documentation included with delivery.",
       },
     ],
     configOptions: [
       {
         label: "Modification Scope",
-        description: "Kit content defined by the specific modification program and aircraft type.",
+        description:
+          "Kit content defined by the specific modification program and aircraft type.",
       },
     ],
     engineeringProcess:
@@ -394,7 +451,8 @@ export const products: Product[] = [
     slug: "analog-to-digital-interface-solutions",
     title: "Analog-to-Digital Interface Solutions",
     shortTitle: "A/D Interface Solutions",
-    tagline: "Interface converter and signal adaptation solutions for cockpit modernization",
+    tagline:
+      "Interface converter and signal adaptation solutions for cockpit modernization",
     overview:
       "Avianor Engineering engineers analog-to-digital interface solutions supporting cockpit modernization programs. Solutions address signal conversion, data bus bridging, and interface adaptation between legacy analog sensors and modern digital avionics systems.",
     iconName: "ArrowLeftRight",
@@ -407,25 +465,30 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Signal Conversion Engineering",
-        description: "Engineering of signal conversion between analog sensors and digital display inputs.",
+        description:
+          "Engineering of signal conversion between analog sensors and digital display inputs.",
       },
       {
         title: "Interface Converter Integration",
-        description: "Selection and integration of commercial interface converters where appropriate.",
+        description:
+          "Selection and integration of commercial interface converters where appropriate.",
       },
       {
         title: "Custom Interface Design",
-        description: "Custom interface design where commercial converters do not meet project requirements.",
+        description:
+          "Custom interface design where commercial converters do not meet project requirements.",
       },
     ],
     configOptions: [
       {
         label: "Signal Types",
-        description: "Defined by the legacy sensors and digital system inputs involved.",
+        description:
+          "Defined by the legacy sensors and digital system inputs involved.",
       },
       {
         label: "Data Bus Protocols",
-        description: "ARINC 429, RS-232, discrete, and analog interfaces addressed per project requirements.",
+        description:
+          "ARINC 429, RS-232, discrete, and analog interfaces addressed per project requirements.",
       },
     ],
     engineeringProcess:
@@ -434,7 +497,10 @@ export const products: Product[] = [
       "Interface functionality is verified during system testing. Documentation covers configuration and applicable interface parameters.",
     disclaimer:
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
-    relatedServiceSlugs: ["analog-to-digital-modernization", "avionics-repair-wiring"],
+    relatedServiceSlugs: [
+      "analog-to-digital-modernization",
+      "avionics-repair-wiring",
+    ],
     metaDescription:
       "Avianor Engineering provides analog-to-digital signal interface solutions for aircraft cockpit modernization and legacy sensor integration programs.",
   },
@@ -442,7 +508,8 @@ export const products: Product[] = [
     slug: "custom-brackets-fabricated-components",
     title: "Custom Brackets and Fabricated Components",
     shortTitle: "Custom Fabricated Parts",
-    tagline: "Precision-fabricated brackets, plates, and components for aircraft applications",
+    tagline:
+      "Precision-fabricated brackets, plates, and components for aircraft applications",
     overview:
       "Avianor Engineering designs and fabricates custom brackets, plates, enclosures, and structural components for aircraft modification and integration projects. All components are produced to drawing-controlled standards with dimensional inspection.",
     iconName: "Shapes",
@@ -455,7 +522,8 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Drawing-Controlled Fabrication",
-        description: "All components fabricated to engineering drawings with revision control.",
+        description:
+          "All components fabricated to engineering drawings with revision control.",
       },
       {
         title: "Sheet-Metal Fabrication",
@@ -473,7 +541,8 @@ export const products: Product[] = [
     configOptions: [
       {
         label: "Material",
-        description: "Aluminum alloy, steel, or other materials per drawing specification.",
+        description:
+          "Aluminum alloy, steel, or other materials per drawing specification.",
       },
       {
         label: "Finish",
@@ -486,7 +555,10 @@ export const products: Product[] = [
       "Dimensional inspection records are provided. Documentation appropriate to the project and applicable requirements.",
     disclaimer:
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
-    relatedServiceSlugs: ["aircraft-parts-manufacturing", "equipment-mounting-solutions"],
+    relatedServiceSlugs: [
+      "aircraft-parts-manufacturing",
+      "equipment-mounting-solutions",
+    ],
     metaDescription:
       "Avianor Engineering designs and fabricates custom brackets, mounting plates, and structural components for aircraft modification and integration projects.",
   },
@@ -494,7 +566,8 @@ export const products: Product[] = [
     slug: "diagnostic-maintenance-tooling",
     title: "Diagnostic and Maintenance Tooling",
     shortTitle: "Diagnostic Tooling",
-    tagline: "Custom diagnostic tools and maintenance aids for aircraft and avionics programs",
+    tagline:
+      "Custom diagnostic tools and maintenance aids for aircraft and avionics programs",
     overview:
       "Avianor Engineering designs and fabricates custom diagnostic and maintenance tooling for aircraft and avionics systems. Tooling supports fault isolation, system monitoring, and acceptance testing for maintenance organizations and integration programs.",
     iconName: "Wrench",
@@ -507,7 +580,8 @@ export const products: Product[] = [
     capabilities: [
       {
         title: "Custom Diagnostic Tool Design",
-        description: "Tooling designed to the specific system, connector, and diagnostic requirement.",
+        description:
+          "Tooling designed to the specific system, connector, and diagnostic requirement.",
       },
       {
         title: "Fabrication",
@@ -515,13 +589,15 @@ export const products: Product[] = [
       },
       {
         title: "Procedures",
-        description: "Diagnostic and operating procedures prepared for each tool.",
+        description:
+          "Diagnostic and operating procedures prepared for each tool.",
       },
     ],
     configOptions: [
       {
         label: "Target System",
-        description: "Tool design driven by the aircraft system or equipment addressed.",
+        description:
+          "Tool design driven by the aircraft system or equipment addressed.",
       },
     ],
     engineeringProcess:
@@ -539,4 +615,3 @@ export const products: Product[] = [
 export function getProductBySlug(slug: string): Product | undefined {
   return products.find((p) => p.slug === slug);
 }
-

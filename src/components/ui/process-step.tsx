@@ -27,7 +27,9 @@ export function ProcessStep({
 
       {/* Step number circle */}
       <div className="relative flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-brand-ice border-2 border-brand-indigo/20 text-brand-indigo">
-        <span className="text-xs font-bold leading-none">{String(step).padStart(2, "0")}</span>
+        <span className="text-xs font-bold leading-none">
+          {String(step).padStart(2, "0")}
+        </span>
       </div>
 
       {/* Content */}
@@ -38,4 +40,3 @@ export function ProcessStep({
     </div>
   );
 }
-

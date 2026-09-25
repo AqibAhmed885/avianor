@@ -49,8 +49,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="mt-3 text-sm text-body/50">
-            Last reviewed:{" "}
-            <time dateTime="2026-09-17">September 17, 2026</time>
+            Last reviewed: <time dateTime="2026-09-17">September 17, 2026</time>
           </p>
         </Container>
       </div>
@@ -69,8 +68,8 @@ export default function PrivacyPage() {
           <p className="mt-1 text-sm leading-relaxed text-amber-700">
             The Privacy Policy text must be reviewed and finalized by qualified
             legal counsel before publication. All sections below are marked as
-            placeholders and must not be treated as legally binding or
-            accurate until verified.
+            placeholders and must not be treated as legally binding or accurate
+            until verified.
           </p>
         </div>
 

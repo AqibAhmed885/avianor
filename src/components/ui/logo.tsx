@@ -43,7 +43,6 @@ function LogoImage({
   inverted: boolean;
   className?: string;
 }) {
-
   if (variant === "mark") {
     return (
       <Image
@@ -60,11 +59,7 @@ function LogoImage({
   if (variant === "wordmark") {
     return (
       <Image
-        src={
-          inverted
-            ? "/brand/logo.png"
-            : "/brand/logo.png"
-        }
+        src={inverted ? "/brand/logo.png" : "/brand/logo.png"}
         alt="Avianor Engineering"
         width={140}
         height={32}
@@ -86,4 +81,3 @@ function LogoImage({
     />
   );
 }
-

@@ -43,7 +43,10 @@ describe("generateStaticParams equivalents", () => {
           // We allow partial matches — additionalServices have no slugs
           // but we just warn here rather than hard-fail
           // This test ensures all WITHIN-services references are valid
-          const isAdditional = ["avionics-installation", "cockpit-modernization"].includes(relSlug);
+          const isAdditional = [
+            "avionics-installation",
+            "cockpit-modernization",
+          ].includes(relSlug);
           if (!isAdditional) {
             expect(allSlugs.has(relSlug)).toBe(true);
           }
@@ -60,4 +63,3 @@ describe("generateStaticParams equivalents", () => {
     expect(products.length).toBe(10);
   });
 });
-

@@ -1,5 +1,9 @@
 import { cn } from "@/lib/utils";
-import type { InputHTMLAttributes, TextareaHTMLAttributes, SelectHTMLAttributes } from "react";
+import type {
+  InputHTMLAttributes,
+  TextareaHTMLAttributes,
+  SelectHTMLAttributes,
+} from "react";
 
 interface BaseFieldProps {
   id: string;
@@ -43,7 +47,11 @@ export function InputField({
     <div className={cn("flex flex-col", className)}>
       <label htmlFor={id} className={labelClasses}>
         {label}
-        {required && <span className="ml-1 text-red-500" aria-hidden="true">*</span>}
+        {required && (
+          <span className="ml-1 text-red-500" aria-hidden="true">
+            *
+          </span>
+        )}
       </label>
       {hint && (
         <p id={hintId} className="mb-1.5 text-xs text-body/60">
@@ -85,7 +93,11 @@ export function TextareaField({
     <div className={cn("flex flex-col", className)}>
       <label htmlFor={id} className={labelClasses}>
         {label}
-        {required && <span className="ml-1 text-red-500" aria-hidden="true">*</span>}
+        {required && (
+          <span className="ml-1 text-red-500" aria-hidden="true">
+            *
+          </span>
+        )}
       </label>
       {hint && (
         <p id={hintId} className="mb-1.5 text-xs text-body/60">
@@ -129,7 +141,11 @@ export function SelectField({
     <div className={cn("flex flex-col", className)}>
       <label htmlFor={id} className={labelClasses}>
         {label}
-        {required && <span className="ml-1 text-red-500" aria-hidden="true">*</span>}
+        {required && (
+          <span className="ml-1 text-red-500" aria-hidden="true">
+            *
+          </span>
+        )}
       </label>
       {hint && (
         <p id={hintId} className="mb-1.5 text-xs text-body/60">
@@ -200,7 +216,10 @@ export function CheckboxField({
           className="mt-0.5 h-4 w-4 cursor-pointer rounded border-brand-mist text-brand-indigo focus:ring-2 focus:ring-brand-indigo focus:ring-offset-1"
           {...props}
         />
-        <label htmlFor={id} className="cursor-pointer text-sm leading-relaxed text-body/80">
+        <label
+          htmlFor={id}
+          className="cursor-pointer text-sm leading-relaxed text-body/80"
+        >
           {label}
         </label>
       </div>
@@ -212,4 +231,3 @@ export function CheckboxField({
     </div>
   );
 }
-

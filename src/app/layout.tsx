@@ -17,7 +17,6 @@ export const metadata: Metadata = buildMetadata({
   title: "Avianor Engineering | Aircraft Modifications and Avionics Solutions",
   description: siteConfig.description,
   path: "",
-  
 });
 
 export default function RootLayout({
@@ -63,4 +62,3 @@ export default function RootLayout({
     </html>
   );
 }
-

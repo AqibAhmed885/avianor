@@ -232,7 +232,8 @@ export const services: Service[] = [
     slug: "air-ambulance-solutions",
     title: "Air Ambulance Solutions",
     shortTitle: "Air Ambulance Solutions",
-    tagline: "Medical-interior engineering for air ambulance and medevac aircraft",
+    tagline:
+      "Medical-interior engineering for air ambulance and medevac aircraft",
     overview:
       "Avianor Engineering provides engineering support for air ambulance interior configuration, medical-equipment integration, and cabin modification projects. Each project is assessed individually based on the aircraft type, operator requirements, medical equipment selected, and applicable approval pathway.",
     iconName: "HeartPulse",
@@ -324,8 +325,7 @@ export const services: Service[] = [
       {
         step: 6,
         title: "Installation",
-        description:
-          "Equipment installation per engineering documentation.",
+        description: "Equipment installation per engineering documentation.",
       },
       {
         step: 7,
@@ -436,7 +436,10 @@ export const services: Service[] = [
       "Testing verifies equipment mounting integrity and electrical interface function. Documentation supports ongoing maintenance and configuration control.",
     disclaimer:
       "Spectrum Aeromed is a registered trademark of its respective owner. Avianor Engineering does not imply endorsement, partnership, distributorship, or authorization by Spectrum Aeromed or any third party. Integration work is subject to applicable approval requirements determined on a project-specific basis.",
-    relatedServiceSlugs: ["air-ambulance-solutions", "aircraft-parts-manufacturing"],
+    relatedServiceSlugs: [
+      "air-ambulance-solutions",
+      "aircraft-parts-manufacturing",
+    ],
     metaDescription:
       "Avianor Engineering provides engineering integration support for air ambulance and medical-interior equipment, including Spectrum Aeromed systems where applicable.",
   },
@@ -521,14 +524,12 @@ export const services: Service[] = [
       {
         step: 2,
         title: "System or Harness Assessment",
-        description:
-          "Inspection of affected wiring, connectors, and systems.",
+        description: "Inspection of affected wiring, connectors, and systems.",
       },
       {
         step: 3,
         title: "Engineering Definition",
-        description:
-          "Fault isolation approach or harness design definition.",
+        description: "Fault isolation approach or harness design definition.",
       },
       {
         step: 4,
@@ -539,14 +540,12 @@ export const services: Service[] = [
       {
         step: 5,
         title: "Installation",
-        description:
-          "Harness installation and system reconnection.",
+        description: "Harness installation and system reconnection.",
       },
       {
         step: 6,
         title: "Testing",
-        description:
-          "Continuity, insulation, and functional verification.",
+        description: "Continuity, insulation, and functional verification.",
       },
       {
         step: 7,
@@ -573,7 +572,8 @@ export const services: Service[] = [
     slug: "weather-radar-installation",
     title: "Weather Radar Installation and Integration",
     shortTitle: "Weather Radar",
-    tagline: "Weather radar installation, antenna integration, and ground-test support",
+    tagline:
+      "Weather radar installation, antenna integration, and ground-test support",
     overview:
       "Avianor Engineering provides engineering and installation support for aircraft weather radar systems. Projects cover equipment selection support, antenna and display integration, radome considerations, wiring, and ground testing.",
     iconName: "Radar",
@@ -757,8 +757,7 @@ export const services: Service[] = [
       {
         step: 4,
         title: "Wiring Design",
-        description:
-          "Harness design and interface documentation.",
+        description: "Harness design and interface documentation.",
       },
       {
         step: 5,
@@ -885,8 +884,7 @@ export const services: Service[] = [
       {
         step: 6,
         title: "Installation",
-        description:
-          "Equipment installation per engineering documentation.",
+        description: "Equipment installation per engineering documentation.",
       },
       {
         step: 7,
@@ -1000,8 +998,7 @@ export const services: Service[] = [
       {
         step: 4,
         title: "Fabrication",
-        description:
-          "Component manufacturing per engineering drawings.",
+        description: "Component manufacturing per engineering drawings.",
       },
       {
         step: 5,
@@ -1147,7 +1144,11 @@ export const services: Service[] = [
 ];
 
 /** Additional services listed on the services overview page */
-export const additionalServices: Array<{ title: string; description: string; iconName: string }> = [
+export const additionalServices: Array<{
+  title: string;
+  description: string;
+  iconName: string;
+}> = [
   {
     title: "Avionics System Installation",
     description:
@@ -1263,4 +1264,3 @@ export function getRelatedServices(service: Service): Service[] {
     .map((slug) => services.find((s) => s.slug === slug))
     .filter((s): s is Service => s !== undefined);
 }
-

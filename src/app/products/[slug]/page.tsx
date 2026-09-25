@@ -14,6 +14,7 @@ import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { ServiceCard } from "@/components/ui/service-card";
 import { IconRenderer } from "@/components/ui/icon-renderer";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 import { products, getProductBySlug } from "@/content/products";
 import { getServiceBySlug } from "@/content/services";
 
@@ -71,7 +72,7 @@ export default async function ProductPage({
   return (
     <>
       {/* ── Breadcrumb ────────────────────────────────────────────────────── */}
-      <div className="border-b border-brand-mist bg-white">
+      {/* <div className="border-b border-brand-mist bg-white">
         <Container className="py-3">
           <Breadcrumb
             items={[
@@ -80,53 +81,25 @@ export default async function ProductPage({
             ]}
           />
         </Container>
-      </div>
+      </div> */}
 
       {/* ── Page header ───────────────────────────────────────────────────── */}
-      <section
-        className="relative overflow-hidden bg-brand-midnight py-16 sm:py-24"
-        aria-labelledby="product-page-heading"
+      <InnerPageHero
+        id="product-page-heading"
+        label="Products &amp; Solutions"
+        title={product.title}
+        description={product.tagline}
+        imageSrc="/images/heroes/products.jpg"
+        imageAlt={`Engineered aviation product: ${product.shortTitle}`}
       >
-        {/* Technical grid background */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-hero-grid opacity-50"
-          aria-hidden="true"
-        />
-        {/* Gradient overlay */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-brand-midnight via-brand-midnight/95 to-brand-indigo/25"
-          aria-hidden="true"
-        />
-        {/* Top accent line */}
-        <div
-          className="pointer-events-none absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-violet-vector/40 to-transparent"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10">
-          {/* Icon */}
-          <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-violet-vector">
-            <IconRenderer
-              name={product.iconName}
-              className="h-7 w-7"
-              strokeWidth={1.5}
-            />
-          </div>
-
-          <p className="mb-3 text-xs font-bold uppercase tracking-widest text-violet-vector">
-            Products &amp; Solutions
-          </p>
-          <h1
-            id="product-page-heading"
-            className="mb-4 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl"
-          >
-            {product.title}
-          </h1>
-          <p className="max-w-2xl text-base leading-relaxed text-blue-100/70 sm:text-lg">
-            {product.tagline}
-          </p>
-        </Container>
-      </section>
+        <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-violet-vector">
+          <IconRenderer
+            name={product.iconName}
+            className="h-6 w-6"
+            strokeWidth={1.5}
+          />
+        </div>
+      </InnerPageHero>
 
       {/* ── Overview ──────────────────────────────────────────────────────── */}
       <section
@@ -162,7 +135,7 @@ export default async function ProductPage({
 
           <ul
             className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
-           
+
             aria-label="Typical applications"
           >
             {product.applications.map((app) => (
@@ -204,7 +177,11 @@ export default async function ProductPage({
                 className="rounded-2xl border border-brand-mist bg-white p-6 shadow-sm"
               >
                 <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand-ice text-brand-indigo">
-                  <Cog className="h-5 w-5" aria-hidden="true" strokeWidth={1.75} />
+                  <Cog
+                    className="h-5 w-5"
+                    aria-hidden="true"
+                    strokeWidth={1.75}
+                  />
                 </div>
                 <h3 className="mb-2 text-sm font-bold text-brand-midnight">
                   {cap.title}

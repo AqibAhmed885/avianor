@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { IconRenderer } from "@/components/ui/icon-renderer";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 
 /* ─── Metadata ──────────────────────────────────────────────────────────── */
 
@@ -92,44 +93,14 @@ export default function QualityPage() {
   return (
     <>
       {/* ── Hero ──────────────────────────────────────────────────────────── */}
-      <section
-        className="relative overflow-hidden bg-brand-midnight py-20 sm:py-28"
-        aria-labelledby="quality-hero-heading"
-      >
-        {/* Technical grid background */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-hero-grid opacity-50"
-          aria-hidden="true"
-        />
-        {/* Gradient overlay */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-brand-midnight via-brand-midnight/95 to-brand-indigo/25"
-          aria-hidden="true"
-        />
-        {/* Top accent line */}
-        <div
-          className="pointer-events-none absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-violet-vector/40 to-transparent"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10">
-          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-violet-vector">
-            Quality &amp; Safety
-          </p>
-          <h1
-            id="quality-hero-heading"
-            className="mb-5 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl"
-          >
-            Quality and Safety Engineering
-          </h1>
-          <p className="max-w-2xl text-base leading-relaxed text-blue-100/75 sm:text-lg">
-            Avianor Engineering applies structured quality and safety
-            engineering principles across every project — from requirements
-            traceability and controlled documentation through inspection,
-            functional testing, and continued support after delivery.
-          </p>
-        </Container>
-      </section>
+      <InnerPageHero
+        id="quality-hero-heading"
+        label="Quality &amp; Safety"
+        title="Quality and Safety Engineering"
+        description="Avianor Engineering applies structured quality and safety engineering principles across every project — from requirements traceability and controlled documentation through inspection, functional testing, and continued support after delivery."
+        imageSrc="/images/heroes/quality.jpg"
+        imageAlt="Aviation quality inspector measuring an aircraft component"
+      />
 
       {/* ── Quality principles ────────────────────────────────────────────── */}
       <section
@@ -188,8 +159,8 @@ export default function QualityPage() {
               Applicable regulatory requirements, approval pathways, and
               authorized release documentation vary by aircraft, modification,
               operator, and jurisdiction. Avianor Engineering works with project
-              stakeholders to identify and address the applicable requirements for
-              each program on a project-specific basis.
+              stakeholders to identify and address the applicable requirements
+              for each program on a project-specific basis.
             </p>
           </div>
         </Container>
@@ -216,9 +187,9 @@ export default function QualityPage() {
               structural repair manuals, and manufacturer-issued service
               information relevant to the modification scope. Where approved
               data exists and is applicable, engineering leverages that data
-              rather than duplicating it. Where new engineering data is required,
-              it is developed to the standard appropriate to the aircraft type
-              and approval pathway.
+              rather than duplicating it. Where new engineering data is
+              required, it is developed to the standard appropriate to the
+              aircraft type and approval pathway.
             </p>
 
             <p>

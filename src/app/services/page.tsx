@@ -5,6 +5,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { ServiceCard } from "@/components/ui/service-card";
 import { IconRenderer } from "@/components/ui/icon-renderer";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 import { services, additionalServices } from "@/content/services";
 
 /* ─── Metadata ───────────────────────────────────────────────────────────── */
@@ -22,26 +23,14 @@ export default function ServicesPage() {
   return (
     <>
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
-      <section
-        className="relative overflow-hidden bg-brand-midnight py-20 sm:py-28"
-        aria-labelledby="services-hero-heading"
-      >
-        {/* Decorative grid overlay */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-hero-grid opacity-20"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10">
-          <SectionHeading
-            label="What We Do"
-            heading="Aviation Engineering Services"
-            headingAs="h1"
-            body="Avianor Engineering provides a full range of aircraft modification, avionics integration, and engineering support services. Each project is assessed individually based on aircraft type, requirements, and applicable documentation."
-            inverted
-          />
-        </Container>
-      </section>
+      <InnerPageHero
+        id="services-hero-heading"
+        label="What We Do"
+        title="Aviation Engineering Services"
+        description="Avianor Engineering provides a full range of aircraft modification, avionics integration, and engineering support services. Each project is assessed individually based on aircraft type, requirements, and applicable documentation."
+        imageSrc="/images/heroes/services.jpg"
+        imageAlt="Modern aircraft cockpit undergoing avionics integration"
+      />
 
       {/* ── Primary Services Grid ─────────────────────────────────────────── */}
       <section
@@ -65,7 +54,7 @@ export default function ServicesPage() {
 
           <ul
             className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
-           
+
             aria-label="Primary engineering services"
           >
             {services.map((service) => (
@@ -100,7 +89,7 @@ export default function ServicesPage() {
 
           <ul
             className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
-           
+
             aria-label="Additional engineering services"
           >
             {additionalServices.map((svc) => (

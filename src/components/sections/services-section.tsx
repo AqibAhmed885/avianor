@@ -2,10 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
-import {
-  ArrowRight,
-  ArrowUpRight,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -16,110 +13,106 @@ gsap.registerPlugin(ScrollTrigger);
 
 const featuredServices = services.slice(0, 6);
 
-/**
- * These images are intentionally separate from your services data
- * so you don't have to modify the existing services content structure.
- *
- * Later, if you want, we can move image into services.ts itself.
- */
 const serviceImages = [
-  // Aircraft Modifications
-  "https://images.unsplash.com/photo-1767861061605-48458529ae64?auto=format&fit=crop&w=1800&q=85",
-
-  // Avionics Integration
-  "https://images.unsplash.com/photo-1579781354199-1ffd36b913dc?auto=format&fit=crop&w=1800&q=85",
-
-  // Medical Aviation
-  "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85",
-
-  // Manufacturing
+  "https://duboisaviation.com/wp-content/uploads/2026/08/night-vision-goggles-pilot-cockpit.jpg",
+  "https://cdn.avbuyer.com/live/uploads/cms/20601_20700/20629_0676f459bd2f8bf4_969X727.jpg",
+  "https://www.aviationtoday.com/wp-content/uploads/2018/04/rega650.jpg",
   "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1800&q=85",
-
-  // Repair and Testing
   "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1800&q=85",
+  "https://honeywellaerospace.scene7.com/is/image/honeywellaerospaceassets/hon-aero-rdr-7000-antenna-640x800",
+];
 
-  // Aviation Operations
-  "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85",
+const serviceCategories = [
+  "Aircraft Engineering",
+  "Avionics Systems",
+  "Medical Aviation",
+  "Manufacturing",
+  "Testing & Repair",
+  "Aviation Operations",
+];
+
+const cardLayouts = [
+  "lg:col-span-7 lg:min-h-[600px]",
+  "lg:col-span-5 lg:min-h-[600px]",
+  "lg:col-span-4 lg:min-h-[500px]",
+  "lg:col-span-8 lg:min-h-[500px]",
+  "lg:col-span-6 lg:min-h-[520px]",
+  "lg:col-span-6 lg:min-h-[520px]",
 ];
 
 export function ServicesSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const headingRef = useRef<HTMLDivElement>(null);
-  const cardsWrapperRef = useRef<HTMLDivElement>(null);
+  const cardsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!sectionRef.current) return;
 
     const ctx = gsap.context(() => {
-      /**
-       * ----------------------------------------------------------
-       * HEADING ANIMATION
-       * ----------------------------------------------------------
-       */
-      if (headingRef.current) {
-        const headingElements =
-          headingRef.current.querySelectorAll(".heading-animate");
+      /* ==================================================== */
+      /* HEADER REVEAL */
+      /* ==================================================== */
 
+      const headingItems =
+        headingRef.current?.querySelectorAll(".heading-reveal");
+
+      if (headingItems?.length) {
         gsap.fromTo(
-          headingElements,
+          headingItems,
           {
-            y: 50,
+            y: 45,
             opacity: 0,
           },
           {
             y: 0,
             opacity: 1,
-            duration: 1,
-            stagger: 0.12,
+            duration: 0.9,
+            stagger: 0.1,
             ease: "power3.out",
-
             scrollTrigger: {
               trigger: headingRef.current,
-              start: "top 82%",
+              start: "top 84%",
               once: true,
             },
-          }
+          },
         );
       }
 
-      /**
-       * ----------------------------------------------------------
-       * SERVICE CARDS
-       * ----------------------------------------------------------
-       */
-      const cards =
-        cardsWrapperRef.current?.querySelectorAll(".service-card");
+      /* ==================================================== */
+      /* CARDS */
+      /* ==================================================== */
+
+      const cards = cardsRef.current?.querySelectorAll(".service-card");
 
       if (cards?.length) {
         gsap.fromTo(
           cards,
           {
-            y: 90,
+            y: 80,
             opacity: 0,
+            scale: 0.975,
           },
           {
             y: 0,
             opacity: 1,
-            duration: 1.1,
-            stagger: 0.12,
+            scale: 1,
+            duration: 1,
+            stagger: 0.09,
             ease: "power3.out",
-
             scrollTrigger: {
-              trigger: cardsWrapperRef.current,
-              start: "top 82%",
+              trigger: cardsRef.current,
+              start: "top 84%",
               once: true,
             },
-          }
+          },
         );
       }
 
-      /**
-       * ----------------------------------------------------------
-       * IMAGE PARALLAX
-       * ----------------------------------------------------------
-       */
-      const images =
-        cardsWrapperRef.current?.querySelectorAll(".service-image");
+      /* ==================================================== */
+      /* IMAGE PARALLAX */
+      /* ==================================================== */
+
+      const images = cardsRef.current?.querySelectorAll(".service-image");
 
       images?.forEach((image) => {
         const card = image.closest(".service-card");
@@ -129,19 +122,18 @@ export function ServicesSection() {
         gsap.fromTo(
           image,
           {
-            yPercent: -7,
+            yPercent: -6,
           },
           {
-            yPercent: 7,
+            yPercent: 6,
             ease: "none",
-
             scrollTrigger: {
               trigger: card,
               start: "top bottom",
               end: "bottom top",
-              scrub: 1,
+              scrub: 1.1,
             },
-          }
+          },
         );
       });
     }, sectionRef);
@@ -152,97 +144,110 @@ export function ServicesSection() {
   return (
     <section
       ref={sectionRef}
+      aria-labelledby="services-section-heading"
       className="
         relative
         overflow-hidden
-        bg-white
+        bg-[#f7f9fc]
         py-20
         sm:py-24
         lg:py-32
       "
-      aria-labelledby="services-section-heading"
     >
-      {/* ======================================================
-          SUBTLE BACKGROUND
-      ====================================================== */}
+      {/* ====================================================== */}
+      {/* BACKGROUND */}
+      {/* ====================================================== */}
+
       <div
+        aria-hidden="true"
         className="
           pointer-events-none
           absolute
-          inset-x-0
-          top-0
-          h-[500px]
-          bg-gradient-to-b
-          from-slate-50
-          to-transparent
+          inset-0
         "
-        aria-hidden="true"
-      />
+      >
+        {/* soft blue glow */}
+        <div
+          className="
+            absolute
+            left-[-220px]
+            top-[120px]
+            h-[560px]
+            w-[560px]
+            rounded-full
+            bg-brand-indigo/[0.06]
+            blur-[140px]
+          "
+        />
+
+        <div
+          className="
+            absolute
+            right-[-200px]
+            top-[45%]
+            h-[520px]
+            w-[520px]
+            rounded-full
+            bg-blue-400/[0.05]
+            blur-[130px]
+          "
+        />
+
+        {/* technical grid */}
+        <div
+          className="
+            absolute
+            inset-0
+            opacity-[0.035]
+            [background-image:linear-gradient(to_right,#17203f_1px,transparent_1px),linear-gradient(to_bottom,#17203f_1px,transparent_1px)]
+            [background-size:64px_64px]
+          "
+        />
+      </div>
 
       <Container className="relative z-10">
-        {/* ======================================================
-            HEADER
-        ====================================================== */}
+        {/* ====================================================== */}
+        {/* HEADER */}
+        {/* ====================================================== */}
+
         <div
           ref={headingRef}
           className="
             mb-12
             grid
-            gap-8
+            gap-9
             lg:mb-16
-            lg:grid-cols-[1fr_0.65fr]
+            lg:grid-cols-[1.15fr_0.65fr]
             lg:items-end
+            lg:gap-16
           "
         >
           {/* LEFT */}
-          <div className="max-w-4xl">
-            <div
-              className="
-                heading-animate
-                mb-5
-                flex
-                items-center
-                gap-3
-              "
-            >
-              <span
-                className="
-                  h-px
-                  w-9
-                  bg-brand-indigo
-                "
-              />
-
-              <p
-                className="
-                  text-xs
-                  font-bold
-                  uppercase
-                  tracking-[0.22em]
-                  text-brand-indigo
-                "
-              >
-                What We Do
-              </p>
-            </div>
+          <div>
+            
 
             <h2
               id="services-section-heading"
               className="
-                heading-animate
+                heading-reveal
                 max-w-4xl
-                text-4xl
+                text-[2.6rem]
                 font-semibold
-                leading-[1.08]
-                tracking-tight
+                leading-[1.02]
+                tracking-[-0.045em]
                 text-brand-midnight
                 sm:text-5xl
-                lg:text-6xl
               "
             >
               Engineering solutions
-              <span className="block text-brand-indigo">
-                built around the aircraft.
+              <span
+                className="
+                  mt-1
+                  block
+                  text-brand-indigo
+                "
+              >
+                shaped around the aircraft.
               </span>
             </h2>
           </div>
@@ -251,89 +256,92 @@ export function ServicesSection() {
           <div className="lg:pb-1">
             <p
               className="
-                heading-animate
-                mb-7
+                heading-reveal
                 max-w-xl
-                text-base
-                leading-relaxed
-                text-body/70
-                sm:text-lg
+                text-[15px]
+                leading-7
+                text-body/65
+                sm:text-base
               "
             >
-              From aircraft modifications and avionics integration to
-              manufacturing, medical aviation and specialized testing,
-              every project is developed around operational requirements,
-              aircraft configuration and applicable documentation.
+              From modifications and avionics integration to manufacturing,
+              medical aviation and specialized testing, every solution is
+              engineered around aircraft configuration, operational needs and
+              technical documentation.
             </p>
 
-            <Link
-              href="/services"
+            <div
               className="
-                heading-animate
-                group
-                inline-flex
+                heading-reveal
+                mt-7
+                flex
                 items-center
-                gap-3
-                text-sm
-                font-semibold
-                text-brand-midnight
-                transition-colors
-                hover:text-brand-indigo
+                gap-5
               "
             >
-              Explore all services
-
-              <span
+              <Link
+                href="/services"
                 className="
-                  flex
-                  h-9
-                  w-9
+                  group
+                  inline-flex
                   items-center
-                  justify-center
-                  rounded-full
-                  border
-                  border-brand-midnight/15
-                  transition-all
-                  duration-300
-                  group-hover:border-brand-indigo
-                  group-hover:bg-brand-indigo
-                  group-hover:text-white
+                  gap-3
+                  text-sm
+                  font-semibold
+                  text-brand-midnight
                 "
               >
-                <ArrowRight
+                View all services
+                <span
                   className="
-                    h-4
-                    w-4
-                    transition-transform
+                    flex
+                    h-10
+                    w-10
+                    items-center
+                    justify-center
+                    rounded-full
+                    bg-brand-midnight
+                    text-white
+                    transition-all
                     duration-300
-                    group-hover:translate-x-0.5
+                    group-hover:scale-105
+                    group-hover:bg-brand-indigo
                   "
-                  aria-hidden="true"
-                />
-              </span>
-            </Link>
+                >
+                  <ArrowRight
+                    className="
+                      h-4
+                      w-4
+                      transition-transform
+                      duration-300
+                      group-hover:translate-x-0.5
+                    "
+                  />
+                </span>
+              </Link>
+
+              
+            </div>
           </div>
         </div>
 
-        {/* ======================================================
-            SERVICES GRID
-        ====================================================== */}
+        {/* ====================================================== */}
+        {/* SERVICES */}
+        {/* ====================================================== */}
+
         <div
-          ref={cardsWrapperRef}
+          ref={cardsRef}
           className="
             grid
             grid-cols-1
-            gap-4
+            gap-2
             md:grid-cols-2
             lg:grid-cols-12
-            lg:gap-5
+            lg:gap-2
           "
         >
           {featuredServices.map((service, index) => {
-            /**
-             * First + fourth cards are larger on desktop.
-             */
-            const isLarge = index === 0 || index === 3;
+            const isPrimary = index === 0 || index === 3;
 
             return (
               <Link
@@ -344,27 +352,29 @@ export function ServicesSection() {
                   group
                   relative
                   isolate
+                  min-h-[430px]
                   overflow-hidden
-                  rounded-[1.5rem]
+                  rounded-2xl
                   bg-brand-midnight
+
                   focus-visible:outline-none
                   focus-visible:ring-2
                   focus-visible:ring-brand-indigo
                   focus-visible:ring-offset-2
 
-                  ${isLarge
-                    ? "min-h-[470px] lg:col-span-8 lg:min-h-[570px]"
-                    : "min-h-[420px] lg:col-span-4 lg:min-h-[570px]"
-                  }
+                  md:min-h-[470px]
+
+                  ${cardLayouts[index]}
                 `}
               >
-                {/* ==============================================
-                    IMAGE WRAPPER
-                ============================================== */}
+                {/* ============================================== */}
+                {/* IMAGE */}
+                {/* ============================================== */}
+
                 <div
                   className="
                     absolute
-                    -inset-y-[8%]
+                    -inset-y-[7%]
                     inset-x-0
                     overflow-hidden
                   "
@@ -375,212 +385,367 @@ export function ServicesSection() {
                     loading={index === 0 ? "eager" : "lazy"}
                     className="
                       service-image
-                      h-[116%]
+                      h-[114%]
                       w-full
                       object-cover
+
                       transition-transform
-                      duration-700
-                      ease-out
-                      group-hover:scale-[1.06]
+                      duration-[900ms]
+                      ease-[cubic-bezier(.22,1,.36,1)]
+
+                      group-hover:scale-[1.065]
                     "
                   />
                 </div>
 
-                {/* ==============================================
-                    DARK IMAGE OVERLAYS
-                ============================================== */}
+                {/* ============================================== */}
+                {/* IMAGE TREATMENT */}
+                {/* ============================================== */}
 
-                <div
+                {/* <div
                   className="
                     absolute
                     inset-0
                     bg-gradient-to-t
-                    from-[#070c1b]
-                    via-[#070c1b]/40
-                    to-[#070c1b]/10
+                    from-[#060b19]/95
+                    via-[#060b19]/42
+                    to-[#060b19]/5
                   "
-                />
+                /> */}
 
-                <div
+                {/* <div
                   className="
                     absolute
                     inset-0
                     bg-gradient-to-r
-                    from-[#070c1b]/40
+                    from-[#081026]/50
                     via-transparent
                     to-transparent
                   "
-                />
+                /> */}
 
-                {/* subtle brand overlay */}
-                <div
+                {/* <div
                   className="
                     absolute
                     inset-0
                     bg-brand-indigo/0
                     transition-colors
-                    duration-500
-                    group-hover:bg-brand-indigo/10
+                    duration-700
+                    group-hover:bg-brand-indigo/[0.10]
                   "
-                />
+                /> */}
 
-                {/* ==============================================
-                    NUMBER
-                ============================================== */}
-                <div
+                {/* subtle inner border */}
+                {/* <div
                   className="
+                    pointer-events-none
                     absolute
-                    left-6
-                    top-6
-                    z-10
-                    flex
-                    items-center
-                    gap-3
-                    lg:left-8
-                    lg:top-8
-                  "
-                >
-                  <span
-                    className="
-                      text-xs
-                      font-semibold
-                      tracking-[0.2em]
-                      text-white/60
-                    "
-                  >
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-
-                  <span className="h-px w-8 bg-white/30" />
-                </div>
-
-                {/* ==============================================
-                    ARROW
-                ============================================== */}
-                <div
-                  className="
-                    absolute
-                    right-6
-                    top-6
-                    z-10
-                    flex
-                    h-11
-                    w-11
-                    items-center
-                    justify-center
-                    rounded-full
+                    inset-[1px]
+                    rounded-[27px]
                     border
-                    border-white/20
-                    bg-white/5
-                    text-white
-                    backdrop-blur-md
-                    transition-all
-                    duration-300
-                    group-hover:border-white
-                    group-hover:bg-white
-                    group-hover:text-brand-midnight
-                    lg:right-8
-                    lg:top-8
-                  "
-                >
-                  <ArrowUpRight
-                    className="
-                      h-5
-                      w-5
-                      transition-transform
-                      duration-300
-                      group-hover:-translate-y-0.5
-                      group-hover:translate-x-0.5
-                    "
-                    aria-hidden="true"
-                  />
-                </div>
+                    border-white/10
 
-                {/* ==============================================
-                    CONTENT
-                ============================================== */}
-                <div
+                    transition-colors
+                    duration-500
+
+                    group-hover:border-white/20
+                  "
+                /> */}
+
+                {/* ============================================== */}
+                {/* TOP META */}
+                {/* ============================================== */}
+
+                {/* <div
                   className="
                     absolute
-                    inset-x-0
-                    bottom-0
-                    z-10
-                    p-6
-                    lg:p-8
+                    inset-x-5
+                    top-5
+                    z-20
+
+                    flex
+                    items-start
+                    justify-between
+
+                    sm:inset-x-6
+                    sm:top-6
+                    lg:inset-x-7
+                    lg:top-7
                   "
                 >
-                  {/* Category */}
-                  <p
-                    className="
-                      mb-3
-                      text-[11px]
-                      font-semibold
-                      uppercase
-                      tracking-[0.2em]
-                      text-blue-200/70
-                    "
-                  >
-                    Aviation Engineering
-                  </p>
-
-                  {/* Title */}
-                  <h3
-                    className={`
-                      max-w-xl
-                      font-semibold
-                      leading-tight
-                      tracking-tight
-                      text-white
-
-                      ${isLarge
-                        ? "text-3xl sm:text-4xl lg:text-5xl"
-                        : "text-3xl lg:text-[2.1rem]"
-                      }
-                    `}
-                  >
-                    {service.title}
-                  </h3>
-
-                  {/* Tagline */}
-                  <p
-                    className="
-                      mt-4
-                      max-w-xl
-                      text-sm
-                      leading-relaxed
-                      text-white/65
-                      transition-colors
-                      duration-300
-                      group-hover:text-white/85
-                      sm:text-base
-                    "
-                  >
-                    {service.tagline}
-                  </p>
-
-                  {/* Bottom line */}
                   <div
                     className="
-                      mt-7
-                      h-px
-                      w-full
-                      overflow-hidden
-                      bg-white/15
+                      flex
+                      items-center
+                      gap-3
                     "
                   >
-                    <div
+                    <span
                       className="
-                        h-full
-                        w-full
-                        origin-left
-                        scale-x-0
-                        bg-white
-                        transition-transform
-                        duration-500
-                        ease-out
-                        group-hover:scale-x-100
+                        flex
+                        h-9
+                        min-w-9
+                        items-center
+                        justify-center
+
+                        rounded-full
+
+                        border
+                        border-white/15
+
+                        bg-black/15
+
+                        px-2
+
+                        text-[11px]
+                        font-semibold
+                        tracking-[0.16em]
+                        text-white/75
+
+                        backdrop-blur-md
+                      "
+                    >
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <span
+                      className="
+                        hidden
+                        h-px
+                        w-8
+                        bg-white/30
+                        sm:block
                       "
                     />
+                  </div>
+
+                  <div
+                    className="
+                      flex
+                      h-11
+                      w-11
+                      items-center
+                      justify-center
+
+                      rounded-full
+
+                      border
+                      border-white/20
+
+                      bg-black/10
+
+                      text-white
+
+                      backdrop-blur-xl
+
+                      transition-all
+                      duration-300
+
+                      group-hover:rotate-6
+                      group-hover:border-white
+                      group-hover:bg-white
+                      group-hover:text-brand-midnight
+                    "
+                  >
+                    <ArrowUpRight
+                      className="
+                        h-[18px]
+                        w-[18px]
+
+                        transition-transform
+                        duration-300
+
+                        group-hover:-translate-y-0.5
+                        group-hover:translate-x-0.5
+                      "
+                    />
+                  </div>
+                </div> */}
+
+                {/* ============================================== */}
+                {/* CONTENT */}
+                {/* ============================================== */}
+
+                <div
+                  className="
+                    absolute
+                    inset-x-2
+                    bottom-2
+                    z-20
+
+                    sm:inset-x-2.5
+                    sm:bottom-2.5
+                    lg:inset-x-3
+                    lg:bottom-3
+                  "
+                >
+                  <div
+                    className="
+                      relative
+                      overflow-hidden
+
+                      rounded-xl
+
+                      border
+                      border-white/15
+
+                      bg-black/20
+
+                      p-3
+
+                      backdrop-blur-md
+
+                      transition-all
+                      duration-500
+
+                      group-hover:border-white/25
+                      group-hover:bg-[#081126]/40
+
+                      sm:p-6
+                      lg:p-7
+                    "
+                  >
+                    {/* tiny glow */}
+                    {/* <div
+                      className="
+                        pointer-events-none
+                        absolute
+                        -right-20
+                        -top-20
+                        h-44
+                        w-44
+                        rounded-full
+                        bg-brand-indigo/20
+                        blur-[70px]
+                      "
+                    /> */}
+
+                    <div className="relative z-10">
+                      {/* <div
+                        className="
+                          mb-4
+                          flex
+                          items-center
+                          gap-3
+                        "
+                      >
+                        <span
+                          className="
+                            rounded-full
+                            border
+                            border-white/15
+                            bg-white/[0.06]
+                            px-3
+                            py-1.5
+                            text-[10px]
+                            font-semibold
+                            uppercase
+                            tracking-[0.17em]
+                            text-blue-100/80
+                          "
+                        >
+                          {serviceCategories[index]}
+                        </span>
+                      </div> */}
+
+                      <h3
+                        className={`
+                          max-w-[700px]
+                          font-medium
+                          leading-[1.08]
+                          tracking-[-0.03em]
+                          text-white
+
+                          ${
+                            isPrimary
+                              ? "text-[2rem] sm:text-4xl lg:text-[2rem]"
+                              : "text-[1.8rem] sm:text-3xl lg:text-[2rem]"
+                          }
+                        `}
+                      >
+                        {service.title}
+                      </h3>
+
+                      <p
+                        className="
+                          mt-4
+                          max-w-2xl
+
+                          text-[13px]
+                          leading-6
+                          text-white/60
+
+                          transition-colors
+                          duration-300
+
+                          group-hover:text-white/80
+
+                          sm:text-sm
+                        "
+                      >
+                        {service.tagline}
+                      </p>
+
+                      {/* footer */}
+                      {/* <div
+                        className="
+                          mt-6
+                          flex
+                          items-center
+                          justify-between
+                          gap-4
+                          border-t
+                          border-white/10
+                          pt-5
+                        "
+                      >
+                        <span
+                          className="
+                            text-[11px]
+                            font-semibold
+                            uppercase
+                            tracking-[0.16em]
+                            text-white/45
+
+                            transition-colors
+                            duration-300
+
+                            group-hover:text-white/70
+                          "
+                        >
+                          Explore capability
+                        </span>
+
+                        <div
+                          className="
+                            relative
+                            h-[2px]
+                            w-14
+                            overflow-hidden
+                            rounded-full
+                            bg-white/15
+                          "
+                        >
+                          <span
+                            className="
+                              absolute
+                              inset-0
+
+                              origin-left
+                              scale-x-0
+
+                              bg-white
+
+                              transition-transform
+                              duration-500
+                              ease-out
+
+                              group-hover:scale-x-100
+                            "
+                          />
+                        </div>
+                      </div> */}
+                    </div>
                   </div>
                 </div>
               </Link>
@@ -588,57 +753,118 @@ export function ServicesSection() {
           })}
         </div>
 
-        {/* ======================================================
-            MOBILE / BOTTOM CTA
-        ====================================================== */}
-        <div
+        {/* ====================================================== */}
+        {/* FOOTER */}
+        {/* ====================================================== */}
+
+        {/* <div
           className="
             mt-10
             flex
-            items-center
-            justify-between
-            border-t
-            border-brand-midnight/10
-            pt-7
+            flex-col
+            gap-6
+
+            rounded-[22px]
+
+            border
+            border-brand-midnight/[0.08]
+
+            bg-white/70
+
+            px-5
+            py-5
+
+            backdrop-blur-xl
+
+            sm:flex-row
+            sm:items-center
+            sm:justify-between
+
+            lg:px-7
           "
         >
-          <p
-            className="
-              hidden
-              text-sm
-              text-body/50
-              sm:block
-            "
-          >
-            Aircraft engineering from initial assessment through
-            certification-ready documentation.
-          </p>
+          <div>
+            <p
+              className="
+                text-[11px]
+                font-bold
+                uppercase
+                tracking-[0.17em]
+                text-brand-indigo
+              "
+            >
+              From concept to implementation
+            </p>
+
+            <p
+              className="
+                mt-1.5
+                max-w-2xl
+                text-sm
+                leading-6
+                text-body/55
+              "
+            >
+              Engineering support from initial assessment through integration,
+              testing and project documentation.
+            </p>
+          </div>
 
           <Link
             href="/contact"
             className="
               group
               inline-flex
+              shrink-0
               items-center
-              gap-2
+              gap-3
+
               text-sm
               font-semibold
-              text-brand-indigo
+              text-brand-midnight
+
+              transition-colors
+
+              hover:text-brand-indigo
             "
           >
             Discuss your project
 
-            <ArrowRight
+            <span
               className="
-                h-4
-                w-4
-                transition-transform
+                flex
+                h-9
+                w-9
+                items-center
+                justify-center
+
+                rounded-full
+
+                border
+                border-brand-midnight/10
+
+                bg-white
+
+                transition-all
                 duration-300
-                group-hover:translate-x-1
+
+                group-hover:border-brand-indigo
+                group-hover:bg-brand-indigo
+                group-hover:text-white
               "
-            />
+            >
+              <ArrowRight
+                className="
+                  h-4
+                  w-4
+                  transition-transform
+                  duration-300
+                  group-hover:translate-x-0.5
+                "
+              />
+            </span>
           </Link>
-        </div>
+        </div> */}
       </Container>
     </section>
   );

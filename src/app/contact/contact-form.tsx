@@ -9,23 +9,38 @@ import {
   SelectField,
   CheckboxField,
 } from "@/components/ui/form-field";
-import {
-  submitContactForm,
-  type ContactFormState,
-} from "./actions";
+import { submitContactForm, type ContactFormState } from "./actions";
 
 const serviceOptions = [
   { value: "", label: "Select a service" },
   { value: "NVG Modifications", label: "NVG Modifications" },
-  { value: "Flight Recorder / AVCR Systems", label: "Flight Recorder / AVCR Systems" },
+  {
+    value: "Flight Recorder / AVCR Systems",
+    label: "Flight Recorder / AVCR Systems",
+  },
   { value: "Air Ambulance Solutions", label: "Air Ambulance Solutions" },
-  { value: "Medical Equipment Integration", label: "Medical Equipment Integration" },
-  { value: "Avionics Repair and Wiring Harnesses", label: "Avionics Repair and Wiring Harnesses" },
+  {
+    value: "Medical Equipment Integration",
+    label: "Medical Equipment Integration",
+  },
+  {
+    value: "Avionics Repair and Wiring Harnesses",
+    label: "Avionics Repair and Wiring Harnesses",
+  },
   { value: "Weather Radar Installation", label: "Weather Radar Installation" },
   { value: "GPS Installation", label: "GPS Installation" },
-  { value: "Analog-to-Digital Modernization", label: "Analog-to-Digital Modernization" },
-  { value: "Aircraft Parts Manufacturing", label: "Aircraft Parts Manufacturing" },
-  { value: "Avionics Test Bench Engineering", label: "Avionics Test Bench Engineering" },
+  {
+    value: "Analog-to-Digital Modernization",
+    label: "Analog-to-Digital Modernization",
+  },
+  {
+    value: "Aircraft Parts Manufacturing",
+    label: "Aircraft Parts Manufacturing",
+  },
+  {
+    value: "Avionics Test Bench Engineering",
+    label: "Avionics Test Bench Engineering",
+  },
   { value: "Wiring Harness Fabrication", label: "Wiring Harness Fabrication" },
   { value: "Engineering Documentation", label: "Engineering Documentation" },
   { value: "General Inquiry", label: "General Inquiry" },
@@ -38,7 +53,10 @@ const timeframeOptions = [
   { value: "1–3 months", label: "1–3 months" },
   { value: "3–6 months", label: "3–6 months" },
   { value: "6–12 months", label: "6–12 months" },
-  { value: "Planning phase — not yet defined", label: "Planning phase — not yet defined" },
+  {
+    value: "Planning phase — not yet defined",
+    label: "Planning phase — not yet defined",
+  },
   { value: "Ongoing / recurring need", label: "Ongoing / recurring need" },
 ];
 
@@ -61,10 +79,7 @@ function SubmitButton() {
 }
 
 export function ContactForm() {
-  const [state, formAction] = useFormState(
-    submitContactForm,
-    initialState,
-  );
+  const [state, formAction] = useFormState(submitContactForm, initialState);
 
   const fieldErrors =
     state.status === "validation-error" ? state.fieldErrors : {};
@@ -246,4 +261,3 @@ export function ContactForm() {
     </form>
   );
 }
-

@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 import { ContactForm } from "./contact-form";
 import { siteConfig } from "@/lib/site-config";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
@@ -19,19 +20,19 @@ export default function ContactPage() {
   return (
     <>
       {/* Page header */}
-      <section className="bg-brand-midnight py-16">
+      <div className="border-b border-brand-mist bg-white py-3">
         <Container>
           <Breadcrumb items={[{ label: "Contact" }]} />
-          <SectionHeading
-            headingAs="h1"
-            label="Get in Touch"
-            heading="Start a Project Conversation"
-            body="Reach out to the Avianor Engineering team to discuss your aircraft, modification requirements, and project scope. We respond to all inquiries."
-            inverted
-            className="mt-6"
-          />
         </Container>
-      </section>
+      </div>
+      <InnerPageHero
+        id="contact-hero-heading"
+        label="Get in Touch"
+        title="Start a Project Conversation"
+        description="Reach out to the Avianor Engineering team to discuss your aircraft, modification requirements, and project scope. We respond to all inquiries."
+        imageSrc="/images/heroes/contact.jpg"
+        imageAlt="Aviation engineering consultation beside an aircraft hangar"
+      />
 
       {/* Main content */}
       <section className="bg-white py-16 sm:py-20">
@@ -65,8 +66,7 @@ export default function ContactPage() {
                       <address className="not-italic text-sm text-body/70">
                         {siteConfig.address.street}
                         <br />
-                        {siteConfig.address.city},{" "}
-                        {siteConfig.address.province}{" "}
+                        {siteConfig.address.city}, {siteConfig.address.province}{" "}
                         {siteConfig.address.postalCode}
                         <br />
                         {siteConfig.address.country}
@@ -102,9 +102,9 @@ export default function ContactPage() {
 
                 {/* Disclaimer */}
                 <p className="text-xs leading-relaxed text-body/50">
-                  Submitting this form constitutes an inquiry only. No commitment,
-                  project scope, pricing, or regulatory approval is implied by
-                  this contact.
+                  Submitting this form constitutes an inquiry only. No
+                  commitment, project scope, pricing, or regulatory approval is
+                  implied by this contact.
                 </p>
               </div>
             </aside>
@@ -163,4 +163,3 @@ function ContactInfoItem({
     </li>
   );
 }
-

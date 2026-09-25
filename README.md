@@ -1,6 +1,7 @@
 # Avianor Engineering Website
 
-Corporate website for Avianor Engineering, built with Next.js 14 App Router, TypeScript, and Tailwind CSS.
+Corporate website for Avianor Engineering, built with Next.js 14 App Router,
+TypeScript, and Tailwind CSS.
 
 ## Technology Stack
 
@@ -16,9 +17,12 @@ Corporate website for Avianor Engineering, built with Next.js 14 App Router, Typ
 ## Project Structure
 
 - `/src/app/` — Next.js App Router pages and layouts
-- `/src/components/ui/` — Reusable, accessible UI components (Button, Cards, Forms, Accordions)
-- `/src/components/sections/` — Large page sections (Hero, Capabilities, Contact CTA)
-- `/src/components/layout/` — Site-wide layout components (Header, Footer, Navigation)
+- `/src/components/ui/` — Reusable, accessible UI components (Button, Cards,
+  Forms, Accordions)
+- `/src/components/sections/` — Large page sections (Hero, Capabilities, Contact
+  CTA)
+- `/src/components/layout/` — Site-wide layout components (Header, Footer,
+  Navigation)
 - `/src/content/` — Centralized content data (Services, Products, Capabilities)
 - `/src/lib/` — Utilities, metadata factories, contact service, site config
 - `/src/types/` — TypeScript interfaces
@@ -44,7 +48,8 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the
+result.
 
 ## Environment Variables
 
@@ -61,13 +66,23 @@ Copy `.env.example` to `.env.local` to configure environment variables.
 
 Before deploying this site to production, you must:
 
-1. **Replace Logo Assets:** Replace the placeholder SVGs in `/public/brand/` with real Avianor Engineering logos.
-2. **Update Site Config:** Open `src/lib/site-config.ts` and replace all `[PLACEHOLDER]` values (phone, email, address, etc.) with real contact information.
-3. **Verify Legal Pages:** Replace the placeholder text in `src/app/privacy/page.tsx` and `src/app/terms/page.tsx` with verified legal text, then remove `noIndex: true` from their metadata.
-4. **Configure Email Provider:** Set up Resend or SendGrid to process contact form submissions.
-5. **Update OG Image:** Replace `/public/images/og-image.jpg` with a real social sharing image.
+1. **Replace Logo Assets:** Replace the placeholder SVGs in `/public/brand/`
+   with real Avianor Engineering logos.
+2. **Update Site Config:** Open `src/lib/site-config.ts` and replace all
+   `[PLACEHOLDER]` values (phone, email, address, etc.) with real contact
+   information.
+3. **Verify Legal Pages:** Replace the placeholder text in
+   `src/app/privacy/page.tsx` and `src/app/terms/page.tsx` with verified legal
+   text, then remove `noIndex: true` from their metadata.
+4. **Configure Email Provider:** Set up Resend or SendGrid to process contact
+   form submissions.
+5. **Update OG Image:** Replace `/public/images/og-image.jpg` with a real social
+   sharing image.
 
 ## Quality and Safety Disclaimer
 
-All text and services presented on this website are structured to describe engineering capabilities without making unauthorized regulatory or certification claims. The content emphasizes structured processes, testing, documentation, and safety accountability. Final regulatory compliance and authorization are always project- and aircraft-specific.
-
+All text and services presented on this website are structured to describe
+engineering capabilities without making unauthorized regulatory or certification
+claims. The content emphasizes structured processes, testing, documentation, and
+safety accountability. Final regulatory compliance and authorization are always
+project- and aircraft-specific.

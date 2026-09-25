@@ -1,4 +1,8 @@
-import { services, getServiceBySlug, getRelatedServices } from "@/content/services";
+import {
+  services,
+  getServiceBySlug,
+  getRelatedServices,
+} from "@/content/services";
 
 describe("Service data integrity", () => {
   test("all services have required fields", () => {
@@ -106,4 +110,3 @@ describe("Service data integrity", () => {
     }
   });
 });
-

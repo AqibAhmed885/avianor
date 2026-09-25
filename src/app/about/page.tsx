@@ -5,6 +5,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { FeatureList } from "@/components/ui/feature-list";
 import { IconRenderer } from "@/components/ui/icon-renderer";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 import { AlertTriangle, CheckCircle2 } from "lucide-react";
 
 // ---------------------------------------------------------------------------
@@ -137,50 +138,21 @@ export default function AboutPage() {
       {/* ------------------------------------------------------------------ */}
       {/* Hero                                                                */}
       {/* ------------------------------------------------------------------ */}
-      <section
-        className="relative overflow-hidden bg-brand-midnight py-24 sm:py-32"
-        aria-labelledby="about-hero-heading"
-      >
-        {/* Technical grid background */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-hero-grid bg-hero-grid opacity-60"
-          aria-hidden="true"
-        />
-        {/* Gradient overlay */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-brand-midnight via-brand-midnight/95 to-brand-indigo/30"
-          aria-hidden="true"
-        />
-        {/* Decorative top line */}
-        <div
-          className="pointer-events-none absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-violet-vector/40 to-transparent"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10">
-          <div className="max-w-3xl">
-            <p className="mb-6 text-xs font-bold uppercase tracking-widest text-violet-vector">
-              Our Story
-            </p>
-            <h1
-              id="about-hero-heading"
-              className="mb-6 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl"
-            >
-              Aviation Engineering Built Around{" "}
-              <span className="bg-brand-gradient-subtle bg-clip-text text-transparent">
-                Operational Reliability
-              </span>
-            </h1>
-            <p className="max-w-2xl text-base leading-relaxed text-blue-100/75 sm:text-lg">
-              Avianor Engineering was founded to close the gap between complex
-              aircraft modification requirements and the engineering rigour
-              needed to deliver them safely and reliably. We exist to support
-              operators who need a capable, accountable engineering partner —
-              from initial requirements through post-delivery support.
-            </p>
-          </div>
-        </Container>
-      </section>
+      <InnerPageHero
+        id="about-hero-heading"
+        label="Our Story"
+        title={
+          <>
+            Aviation Engineering Built Around{" "}
+            <span className="bg-brand-gradient-subtle bg-clip-text text-transparent">
+              Operational Reliability
+            </span>
+          </>
+        }
+        description="Avianor Engineering was founded to close the gap between complex aircraft modification requirements and the engineering rigour needed to deliver them safely and reliably. We support operators from initial requirements through post-delivery support."
+        imageSrc="/images/heroes/about.jpg"
+        imageAlt="Modern business aircraft inside an engineering hangar"
+      />
 
       {/* ------------------------------------------------------------------ */}
       {/* Company Overview                                                    */}
@@ -447,7 +419,7 @@ export default function AboutPage() {
 
           <ul
             className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
-           
+
             aria-label="Aviation markets served"
           >
             {marketsServed.map((market) => (
@@ -489,11 +461,12 @@ export default function AboutPage() {
           <div className="space-y-5 text-base leading-relaxed text-body/80">
             <p>
               All engineering work at Avianor Engineering is conducted with
-              reference to applicable aircraft documentation — including aircraft
-              maintenance manuals, wiring diagrams, structural repair manuals,
-              component maintenance manuals, and type-specific engineering data.
-              We do not fabricate or install to informal standards; every
-              deliverable traces to a documented engineering basis.
+              reference to applicable aircraft documentation — including
+              aircraft maintenance manuals, wiring diagrams, structural repair
+              manuals, component maintenance manuals, and type-specific
+              engineering data. We do not fabricate or install to informal
+              standards; every deliverable traces to a documented engineering
+              basis.
             </p>
             <p>
               We apply approved procedures for fabrication, wiring, bonding, and
@@ -514,9 +487,9 @@ export default function AboutPage() {
               Safety and airworthiness responsibility for any completed
               modification remains with the applicable regulatory authority and
               the aircraft owner-operator. Avianor Engineering provides
-              engineering services in support of modification programmes and does
-              not make regulatory conformity or certification claims on behalf of
-              clients.
+              engineering services in support of modification programmes and
+              does not make regulatory conformity or certification claims on
+              behalf of clients.
             </p>
           </div>
         </Container>
@@ -544,10 +517,7 @@ export default function AboutPage() {
             className="mx-auto mb-14"
           />
 
-          <ul
-            className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
-           
-          >
+          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {whyAvianor.map((item) => (
               <li
                 key={item.title}

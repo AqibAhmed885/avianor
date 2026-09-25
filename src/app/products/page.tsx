@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ProductCard } from "@/components/ui/product-card";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 import { products } from "@/content/products";
 
 /* ─── Metadata ──────────────────────────────────────────────────────────── */
@@ -22,44 +23,14 @@ export default function ProductsPage() {
   return (
     <>
       {/* ── Hero ──────────────────────────────────────────────────────────── */}
-      <section
-        className="relative overflow-hidden bg-brand-midnight py-20 sm:py-28"
-        aria-labelledby="products-hero-heading"
-      >
-        {/* Technical grid background */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-hero-grid opacity-50"
-          aria-hidden="true"
-        />
-        {/* Gradient overlay */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-brand-midnight via-brand-midnight/95 to-brand-indigo/25"
-          aria-hidden="true"
-        />
-        {/* Top accent line */}
-        <div
-          className="pointer-events-none absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-violet-vector/40 to-transparent"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10">
-          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-violet-vector">
-            Products &amp; Solutions
-          </p>
-          <h1
-            id="products-hero-heading"
-            className="mb-5 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl"
-          >
-            Engineering Solutions and Products
-          </h1>
-          <p className="max-w-2xl text-base leading-relaxed text-blue-100/75 sm:text-lg">
-            Hardware, wiring, tooling, and configurable engineering solutions
-            developed in support of aircraft modification and integration
-            programs. Each solution is configured to the specific project,
-            aircraft type, and approval pathway.
-          </p>
-        </Container>
-      </section>
+      <InnerPageHero
+        id="products-hero-heading"
+        label="Products &amp; Solutions"
+        title="Engineering Solutions and Products"
+        description="Hardware, wiring, tooling, and configurable engineering solutions developed in support of aircraft modification and integration programs. Each solution is configured to the specific project, aircraft type, and approval pathway."
+        imageSrc="/images/heroes/products.jpg"
+        imageAlt="Aviation wiring harnesses and engineered aircraft components"
+      />
 
       {/* ── Important note ────────────────────────────────────────────────── */}
       <section aria-label="Important note about products">

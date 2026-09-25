@@ -13,13 +13,28 @@ export const mainNavigation: NavItem[] = [
     children: [
       { label: "All Services", href: "/services" },
       { label: "NVG Modifications", href: "/services/nvg-modifications" },
-      { label: "Flight Recorder & AVCR", href: "/services/flight-recorder-avcr" },
-      { label: "Air Ambulance Solutions", href: "/services/air-ambulance-solutions" },
-      { label: "Avionics Repair & Wiring", href: "/services/avionics-repair-wiring" },
+      {
+        label: "Flight Recorder & AVCR",
+        href: "/services/flight-recorder-avcr",
+      },
+      {
+        label: "Air Ambulance Solutions",
+        href: "/services/air-ambulance-solutions",
+      },
+      {
+        label: "Avionics Repair & Wiring",
+        href: "/services/avionics-repair-wiring",
+      },
       { label: "Weather Radar", href: "/services/weather-radar-installation" },
       { label: "GPS Installation", href: "/services/gps-installation" },
-      { label: "Analog-to-Digital Modernization", href: "/services/analog-to-digital-modernization" },
-      { label: "Parts Manufacturing", href: "/services/aircraft-parts-manufacturing" },
+      {
+        label: "Analog-to-Digital Modernization",
+        href: "/services/analog-to-digital-modernization",
+      },
+      {
+        label: "Parts Manufacturing",
+        href: "/services/aircraft-parts-manufacturing",
+      },
       { label: "Avionics Test Benches", href: "/services/avionics-test-bench" },
     ],
   },
@@ -28,14 +43,38 @@ export const mainNavigation: NavItem[] = [
     href: "/products",
     children: [
       { label: "All Products & Solutions", href: "/products" },
-      { label: "Wiring Harnesses", href: "/products/avionics-wiring-harnesses" },
-      { label: "Electrical Panels", href: "/products/aircraft-electrical-panels" },
-      { label: "Mounting Solutions", href: "/products/equipment-mounting-solutions" },
-      { label: "Test Bench Solutions", href: "/products/avionics-test-benches" },
-      { label: "Breakout & Interface Boxes", href: "/products/breakout-interface-boxes" },
-      { label: "Medical Mounting Hardware", href: "/products/medical-equipment-mounting" },
-      { label: "Modification Kits", href: "/products/aircraft-modification-kits" },
-      { label: "A/D Interface Solutions", href: "/products/analog-to-digital-interface-solutions" },
+      {
+        label: "Wiring Harnesses",
+        href: "/products/avionics-wiring-harnesses",
+      },
+      {
+        label: "Electrical Panels",
+        href: "/products/aircraft-electrical-panels",
+      },
+      {
+        label: "Mounting Solutions",
+        href: "/products/equipment-mounting-solutions",
+      },
+      {
+        label: "Test Bench Solutions",
+        href: "/products/avionics-test-benches",
+      },
+      {
+        label: "Breakout & Interface Boxes",
+        href: "/products/breakout-interface-boxes",
+      },
+      {
+        label: "Medical Mounting Hardware",
+        href: "/products/medical-equipment-mounting",
+      },
+      {
+        label: "Modification Kits",
+        href: "/products/aircraft-modification-kits",
+      },
+      {
+        label: "A/D Interface Solutions",
+        href: "/products/analog-to-digital-interface-solutions",
+      },
     ],
   },
   { label: "Capabilities", href: "/capabilities" },
@@ -53,19 +92,37 @@ export const footerNavigation = {
   services: [
     { label: "NVG Modifications", href: "/services/nvg-modifications" },
     { label: "Flight Recorder & AVCR", href: "/services/flight-recorder-avcr" },
-    { label: "Air Ambulance Solutions", href: "/services/air-ambulance-solutions" },
-    { label: "Avionics Repair & Wiring", href: "/services/avionics-repair-wiring" },
+    {
+      label: "Air Ambulance Solutions",
+      href: "/services/air-ambulance-solutions",
+    },
+    {
+      label: "Avionics Repair & Wiring",
+      href: "/services/avionics-repair-wiring",
+    },
     { label: "Weather Radar", href: "/services/weather-radar-installation" },
     { label: "GPS Installation", href: "/services/gps-installation" },
-    { label: "Analog-to-Digital", href: "/services/analog-to-digital-modernization" },
+    {
+      label: "Analog-to-Digital",
+      href: "/services/analog-to-digital-modernization",
+    },
     { label: "All Services", href: "/services" },
   ],
   products: [
     { label: "Wiring Harnesses", href: "/products/avionics-wiring-harnesses" },
-    { label: "Electrical Panels", href: "/products/aircraft-electrical-panels" },
-    { label: "Mounting Solutions", href: "/products/equipment-mounting-solutions" },
+    {
+      label: "Electrical Panels",
+      href: "/products/aircraft-electrical-panels",
+    },
+    {
+      label: "Mounting Solutions",
+      href: "/products/equipment-mounting-solutions",
+    },
     { label: "Test Bench Solutions", href: "/products/avionics-test-benches" },
-    { label: "Medical Mounting Hardware", href: "/products/medical-equipment-mounting" },
+    {
+      label: "Medical Mounting Hardware",
+      href: "/products/medical-equipment-mounting",
+    },
     { label: "All Products", href: "/products" },
   ],
   legal: [
@@ -73,4 +130,3 @@ export const footerNavigation = {
     { label: "Terms of Use", href: "/terms" },
   ],
 };
-

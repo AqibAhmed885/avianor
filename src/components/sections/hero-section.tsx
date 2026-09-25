@@ -21,7 +21,8 @@ export function HeroSection() {
       <div
         className="pointer-events-none absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: "url('https://i.pinimg.com/1200x/cc/81/64/cc8164f9dd1e6d705416265c11cf7424.jpg')",
+          backgroundImage:
+            "url('https://i.pinimg.com/1200x/cc/81/64/cc8164f9dd1e6d705416265c11cf7424.jpg')",
         }}
         aria-hidden="true"
       />
@@ -196,6 +197,7 @@ export function HeroSection() {
               tracking-tight
               text-white
               motion-reduce:animate-none
+              capitalize
               sm:text-5xl
               lg:text-6xl
               xl:text-7xl
@@ -203,7 +205,6 @@ export function HeroSection() {
           >
             Engineering confidence
             <br />
-
             <span
               className="
                 bg-gradient-to-r

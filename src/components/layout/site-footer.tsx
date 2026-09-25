@@ -24,7 +24,10 @@ export function SiteFooter() {
               <ContactLine icon="mail" href={`mailto:${siteConfig.email}`}>
                 {siteConfig.email}
               </ContactLine>
-              <ContactLine icon="phone" href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
+              <ContactLine
+                icon="phone"
+                href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
+              >
                 {siteConfig.phone}
               </ContactLine>
               <ContactLine icon="map">
@@ -57,7 +60,10 @@ export function SiteFooter() {
             </p>
           </div>
 
-          <nav aria-label="Legal navigation" className="flex flex-shrink-0 gap-4">
+          <nav
+            aria-label="Legal navigation"
+            className="flex flex-shrink-0 gap-4"
+          >
             {footerNavigation.legal.map((link) => (
               <Link
                 key={link.href}
@@ -113,14 +119,24 @@ function ContactLine({
 }) {
   const iconEl =
     icon === "mail" ? (
-      <Mail className="h-3.5 w-3.5 flex-shrink-0 mt-0.5 text-blue-100/40" aria-hidden="true" />
+      <Mail
+        className="h-3.5 w-3.5 flex-shrink-0 mt-0.5 text-blue-100/40"
+        aria-hidden="true"
+      />
     ) : icon === "phone" ? (
-      <Phone className="h-3.5 w-3.5 flex-shrink-0 mt-0.5 text-blue-100/40" aria-hidden="true" />
+      <Phone
+        className="h-3.5 w-3.5 flex-shrink-0 mt-0.5 text-blue-100/40"
+        aria-hidden="true"
+      />
     ) : (
-      <MapPin className="h-3.5 w-3.5 flex-shrink-0 mt-0.5 text-blue-100/40" aria-hidden="true" />
+      <MapPin
+        className="h-3.5 w-3.5 flex-shrink-0 mt-0.5 text-blue-100/40"
+        aria-hidden="true"
+      />
     );
 
-  const textClasses = "text-sm text-blue-100/70 hover:text-white transition-colors";
+  const textClasses =
+    "text-sm text-blue-100/70 hover:text-white transition-colors";
 
   return (
     <div className="flex items-start gap-2">
@@ -135,4 +151,3 @@ function ContactLine({
     </div>
   );
 }
-

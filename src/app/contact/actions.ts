@@ -56,13 +56,14 @@ const contactSchema = z.object({
   message: z
     .string()
     .trim()
-    .min(20, "Please provide a brief project description (at least 20 characters).")
+    .min(
+      20,
+      "Please provide a brief project description (at least 20 characters).",
+    )
     .max(3000, "Message must be under 3000 characters."),
-  consentGiven: z
-    .string()
-    .refine((val) => val === "true", {
-      message: "You must acknowledge the consent statement to submit this form.",
-    }),
+  consentGiven: z.string().refine((val) => val === "true", {
+    message: "You must acknowledge the consent statement to submit this form.",
+  }),
 });
 
 export type ContactFormState =
@@ -94,7 +95,9 @@ export async function submitContactForm(
 
   if (!result.success) {
     const fieldErrors: Record<string, string[]> = {};
-    for (const [key, errors] of Object.entries(result.error.flatten().fieldErrors)) {
+    for (const [key, errors] of Object.entries(
+      result.error.flatten().fieldErrors,
+    )) {
       if (errors) fieldErrors[key] = errors;
     }
     return { status: "validation-error", fieldErrors };
@@ -121,14 +124,18 @@ export async function submitContactForm(
     }
     return {
       status: "error",
-      message: "Unable to send your inquiry at this time. Please try again or contact us directly.",
+      message:
+        "Unable to send your inquiry at this time. Please try again or contact us directly.",
     };
   } catch (err) {
-    console.error("[contactAction] Failed to send inquiry:", err instanceof Error ? err.message : "Unknown error");
+    console.error(
+      "[contactAction] Failed to send inquiry:",
+      err instanceof Error ? err.message : "Unknown error",
+    );
     return {
       status: "error",
-      message: "A technical error occurred. Please try again later or contact us directly.",
+      message:
+        "A technical error occurred. Please try again later or contact us directly.",
     };
   }
 }
-

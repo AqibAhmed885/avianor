@@ -41,7 +41,9 @@ describe("Breadcrumb component", () => {
 
   it("has an accessible nav landmark with label", () => {
     render(<Breadcrumb items={[{ label: "Contact" }]} />);
-    expect(screen.getByRole("navigation", { name: "Breadcrumb" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("navigation", { name: "Breadcrumb" }),
+    ).toBeInTheDocument();
   });
 
   it("renders as an ordered list", () => {
@@ -57,4 +59,3 @@ describe("Breadcrumb component", () => {
     );
   });
 });
-

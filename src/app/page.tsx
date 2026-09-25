@@ -7,6 +7,7 @@ import { QualitySection } from "@/components/sections/quality-section";
 import { ContactCta } from "@/components/sections/contact-cta";
 import { Container } from "@/components/ui/container";
 import { AboutSection } from "@/components/sections/about-section";
+import { ReverseEngineeringProcessSection } from "@/components/sections/reverseEngineeringProcessSection";
 
 export default function HomePage() {
   return (
@@ -16,6 +17,9 @@ export default function HomePage() {
 
       {/* ── About ──────────────────────────────────────────────────────── */}
       <AboutSection />
+
+      {/* ── Reverse Engineering Process ─────────────────────────────────────── */}
+      <ReverseEngineeringProcessSection />
 
       {/* ── Services ─────────────────────────────────────────────────────── */}
       <ServicesSection />

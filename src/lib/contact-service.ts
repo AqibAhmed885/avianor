@@ -171,4 +171,3 @@ export async function sendContactInquiry(
       return sendViaMock(payload);
   }
 }
-

@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { IconRenderer } from "@/components/ui/icon-renderer";
 import { ContactCta } from "@/components/sections/contact-cta";
+import { InnerPageHero } from "@/components/sections/inner-page-hero";
 import { cn } from "@/lib/utils";
 
 // ---------------------------------------------------------------------------
@@ -60,10 +61,7 @@ function CapabilityGroupSection({
 
   return (
     <section
-      className={cn(
-        "py-16 sm:py-20",
-        isEven ? "bg-white" : "bg-brand-ice",
-      )}
+      className={cn("py-16 sm:py-20", isEven ? "bg-white" : "bg-brand-ice")}
       aria-labelledby={`capability-group-${index}-heading`}
     >
       <Container>
@@ -107,68 +105,37 @@ export default function CapabilitiesPage() {
       {/* ------------------------------------------------------------------ */}
       {/* Hero                                                                */}
       {/* ------------------------------------------------------------------ */}
-      <section
-        className="relative overflow-hidden bg-brand-midnight py-24 sm:py-32"
-        aria-labelledby="capabilities-hero-heading"
+      <InnerPageHero
+        id="capabilities-hero-heading"
+        label="Engineering Capabilities"
+        title={
+          <>
+            A Structured Approach to{" "}
+            <span className="bg-brand-gradient-subtle bg-clip-text text-transparent">
+              Every Aircraft Project
+            </span>
+          </>
+        }
+        description="Avianor Engineering applies disciplined engineering methods across the complete modification lifecycle — from requirements definition and system architecture through integration, manufacturing, testing, documentation, and continued technical support."
+        imageSrc="/images/heroes/capabilities.jpg"
+        imageAlt="Aerospace engineer reviewing aircraft avionics and wiring"
       >
-        {/* Technical grid background */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-hero-grid bg-hero-grid opacity-60"
-          aria-hidden="true"
-        />
-        {/* Gradient overlay */}
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-brand-midnight via-brand-midnight/95 to-brand-indigo/30"
-          aria-hidden="true"
-        />
-        {/* Decorative top line */}
-        <div
-          className="pointer-events-none absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-violet-vector/40 to-transparent"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10">
-          <div className="max-w-3xl">
-            <p className="mb-6 text-xs font-bold uppercase tracking-widest text-violet-vector">
-              Engineering Capabilities
-            </p>
-            <h1
-              id="capabilities-hero-heading"
-              className="mb-6 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl"
-            >
-              A Structured Approach to{" "}
-              <span className="bg-brand-gradient-subtle bg-clip-text text-transparent">
-                Every Aircraft Project
-              </span>
-            </h1>
-            <p className="max-w-2xl text-base leading-relaxed text-blue-100/75 sm:text-lg">
-              Avianor Engineering applies disciplined engineering methods across
-              the complete modification lifecycle — from requirements definition
-              and system architecture through integration, manufacturing, testing,
-              documentation, and continued technical support. Our capabilities
-              span six core engineering domains, structured to address the full
-              scope of aircraft systems work.
-            </p>
-
-            {/* Capability group pill strip */}
-            <div className="mt-10 border-t border-white/10 pt-8">
-              <p className="mb-4 text-xs font-bold uppercase tracking-widest text-blue-100/40">
-                Capability Domains
-              </p>
-              <ul className="flex flex-wrap gap-2.5">
-                {capabilityGroups.map((group) => (
-                  <li
-                    key={group.label}
-                    className="rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-sm font-medium text-blue-100/70"
-                  >
-                    {group.label}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </Container>
-      </section>
+        <div className="border-t border-white/10 pt-6">
+          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-blue-100/40">
+            Capability Domains
+          </p>
+          <ul className="flex flex-wrap gap-2.5">
+            {capabilityGroups.map((group) => (
+              <li
+                key={group.label}
+                className="rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-sm font-medium text-blue-100/70"
+              >
+                {group.label}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </InnerPageHero>
 
       {/* ------------------------------------------------------------------ */}
       {/* Capabilities Grid — one section per group, alternating bg          */}
@@ -238,7 +205,7 @@ export default function CapabilitiesPage() {
 
           <ul
             className="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3"
-           
+
             aria-label="All engineering capabilities"
           >
             {allCapabilityTitles.map((title) => (

@@ -51,4 +51,3 @@ export function buildMetadata({
       : { index: true, follow: true },
   };
 }
-
