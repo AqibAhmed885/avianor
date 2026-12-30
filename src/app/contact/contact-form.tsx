@@ -245,8 +245,8 @@ export function ContactForm() {
         label={
           <>
             I acknowledge that submitting this form constitutes an inquiry only.
-            No commitment, approval, or project scope is implied. Avianor
-            Engineering will use this information to respond to my inquiry.
+            No commitment, approval, or project scope is implied. Avionieer
+            Engineering Services will use this information to respond to my inquiry.
           </>
         }
         error={fieldErrors.consentGiven?.[0]}

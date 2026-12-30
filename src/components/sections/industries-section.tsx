@@ -24,7 +24,7 @@ export function IndustriesSection() {
           id="industries-section-heading"
           label="Markets Served"
           heading="Industries We Support"
-          body="Avianor Engineering works with a range of aviation operators and organizations — from commercial fleets and business aviation to specialized mission operators."
+          body="Avionieer Engineering Services works with a range of aviation operators and organizations — from commercial fleets and business aviation to specialized mission operators."
           align="center"
           className="mb-12"
         />

@@ -13,7 +13,7 @@ import { services, additionalServices } from "@/content/services";
 export const metadata: Metadata = buildMetadata({
   title: "Aviation Engineering Services",
   description:
-    "Avianor Engineering provides a full range of aircraft modification, avionics integration, and engineering support services — assessed individually per aircraft type and project requirements.",
+    "Avionieer Engineering Services provides a full range of aircraft modification, avionics integration, and engineering support services — assessed individually per aircraft type and project requirements.",
   path: "/services",
 });
 
@@ -27,7 +27,7 @@ export default function ServicesPage() {
         id="services-hero-heading"
         label="What We Do"
         title="Aviation Engineering Services"
-        description="Avianor Engineering provides a full range of aircraft modification, avionics integration, and engineering support services. Each project is assessed individually based on aircraft type, requirements, and applicable documentation."
+        description="Avionieer Engineering Services provides a full range of aircraft modification, avionics integration, and engineering support services. Each project is assessed individually based on aircraft type, requirements, and applicable documentation."
         imageSrc="/images/heroes/services.jpg"
         imageAlt="Modern aircraft cockpit undergoing avionics integration"
       />
@@ -83,7 +83,7 @@ export default function ServicesPage() {
             label="Also Available"
             heading="Additional Engineering Services"
             headingAs="h2"
-            body="Beyond our core offerings, Avianor Engineering supports a broad range of technical services across modification programs and avionics projects."
+            body="Beyond our core offerings, Avionieer Engineering Services supports a broad range of technical services across modification programs and avionics projects."
             className="mb-12"
           />
 

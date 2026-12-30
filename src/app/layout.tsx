@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/site-config";
 import { buildMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Avianor Engineering | Aircraft Modifications and Avionics Solutions",
+  title: "Avionieer Engineering Services | Aircraft Modifications and Avionics Solutions",
   description: siteConfig.description,
   path: "",
 });

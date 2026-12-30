@@ -29,7 +29,7 @@ export interface ContactResult {
 /** Format a payload into a plain-text email body */
 function formatEmailBody(payload: ContactPayload): string {
   return `
-New project inquiry from the Avianor Engineering website.
+New project inquiry from the Avionieer Engineering Services website.
 
 Full Name: ${payload.fullName}
 Company / Organization: ${payload.company}
@@ -45,7 +45,7 @@ Message:
 ${payload.message}
 
 —
-Sent via the Avianor Engineering contact form.
+Sent via the Avionieer Engineering Services contact form.
 `.trim();
 }
 

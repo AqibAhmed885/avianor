@@ -1,6 +1,6 @@
-# Avianor Engineering Website
+# Avionieer Engineering Services Website
 
-Corporate website for Avianor Engineering, built with Next.js 14 App Router,
+Corporate website for Avionieer Engineering Services, built with Next.js 14 App Router,
 TypeScript, and Tailwind CSS.
 
 ## Technology Stack
@@ -27,7 +27,7 @@ TypeScript, and Tailwind CSS.
 - `/src/lib/` — Utilities, metadata factories, contact service, site config
 - `/src/types/` — TypeScript interfaces
 - `/src/__tests__/` — Jest test suites
-- `/public/brand/` — Placeholder SVGs for Avianor brand assets
+- `/public/brand/` — Placeholder SVGs for AES brand assets
 
 ## Getting Started
 
@@ -67,7 +67,7 @@ Copy `.env.example` to `.env.local` to configure environment variables.
 Before deploying this site to production, you must:
 
 1. **Replace Logo Assets:** Replace the placeholder SVGs in `/public/brand/`
-   with real Avianor Engineering logos.
+   with real Avionieer Engineering Services logos.
 2. **Update Site Config:** Open `src/lib/site-config.ts` and replace all
    `[PLACEHOLDER]` values (phone, email, address, etc.) with real contact
    information.

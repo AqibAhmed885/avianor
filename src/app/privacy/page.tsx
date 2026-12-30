@@ -7,7 +7,7 @@ export function generateMetadata(): Metadata {
   return buildMetadata({
     title: "Privacy Policy",
     description:
-      "Privacy Policy for Avianor Engineering. Learn how we handle information collected through our website and services.",
+      "Privacy Policy for Avionieer Engineering Services. Learn how we handle information collected through our website and services.",
     path: "/privacy",
     noIndex: true, // noindex until legal counsel finalizes the text
   });

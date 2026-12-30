@@ -7,7 +7,7 @@ export function generateMetadata(): Metadata {
   return buildMetadata({
     title: "Terms of Use",
     description:
-      "Terms of Use for Avianor Engineering. Read the conditions governing use of our website and services.",
+      "Terms of Use for Avionieer Engineering Services. Read the conditions governing use of our website and services.",
     path: "/terms",
     noIndex: true, // noindex until legal counsel finalizes the text
   });

@@ -8,7 +8,7 @@ export const services: Service[] = [
     shortTitle: "NVG Modifications",
     tagline: "Cockpit lighting engineered for NVG-compatible operations",
     overview:
-      "Avianor Engineering provides technical support for aircraft cockpit and cabin lighting modifications intended to support night vision goggle operations. Projects are assessed on an aircraft-specific basis covering existing lighting systems, instrument panels, and operational requirements.",
+      "Avionieer Engineering Services provides technical support for aircraft cockpit and cabin lighting modifications intended to support night vision goggle operations. Projects are assessed on an aircraft-specific basis covering existing lighting systems, instrument panels, and operational requirements.",
     iconName: "MoonStar",
     capabilities: [
       {
@@ -110,7 +110,7 @@ export const services: Service[] = [
       "cockpit-modernization",
     ],
     metaDescription:
-      "Avianor Engineering provides NVG cockpit and cabin lighting modification support — from system assessment through installation, testing, and documentation.",
+      "Avionieer Engineering Services provides NVG cockpit and cabin lighting modification support — from system assessment through installation, testing, and documentation.",
   },
 
   // ─── 2. Flight Recorder & AVCR ───────────────────────────────────────────
@@ -121,7 +121,7 @@ export const services: Service[] = [
     tagline:
       "Flight-data and airborne video camera recorder (AVCR) installation and integration support",
     overview:
-      "Avianor Engineering provides engineering support for flight recorder system installation, replacement, and integration — including airborne video camera recorder (AVCR) systems that capture cockpit audio, video, and operational data. Projects are scoped per aircraft type, existing data-acquisition architecture, and operator requirements.",
+      "Avionieer Engineering Services provides engineering support for flight recorder system installation, replacement, and integration — including airborne video camera recorder (AVCR) systems that capture cockpit audio, video, and operational data. Projects are scoped per aircraft type, existing data-acquisition architecture, and operator requirements.",
     iconName: "Database",
     capabilities: [
       {
@@ -224,7 +224,7 @@ export const services: Service[] = [
       "Applicable regulatory requirements, recording mandates, approval pathways, and authorized release documentation vary by aircraft type, operator, and jurisdiction. Compliance with jurisdiction-specific requirements is determined on a project-specific basis.",
     relatedServiceSlugs: ["avionics-repair-wiring", "avionics-installation"],
     metaDescription:
-      "Avianor Engineering provides flight recorder and AVCR system installation, integration, and upgrade support for commercial, air ambulance, and special-mission operators.",
+      "Avionieer Engineering Services provides flight recorder and AVCR system installation, integration, and upgrade support for commercial, air ambulance, and special-mission operators.",
   },
 
   // ─── 3. Air Ambulance Solutions ───────────────────────────────────────────
@@ -235,7 +235,7 @@ export const services: Service[] = [
     tagline:
       "Medical-interior engineering for air ambulance and medevac aircraft",
     overview:
-      "Avianor Engineering provides engineering support for air ambulance interior configuration, medical-equipment integration, and cabin modification projects. Each project is assessed individually based on the aircraft type, operator requirements, medical equipment selected, and applicable approval pathway.",
+      "Avionieer Engineering Services provides engineering support for air ambulance interior configuration, medical-equipment integration, and cabin modification projects. Each project is assessed individually based on the aircraft type, operator requirements, medical equipment selected, and applicable approval pathway.",
     iconName: "HeartPulse",
     capabilities: [
       {
@@ -352,7 +352,7 @@ export const services: Service[] = [
       "aircraft-parts-manufacturing",
     ],
     metaDescription:
-      "Avianor Engineering provides air ambulance interior configuration, medical-equipment integration, and cabin modification support for helicopter and fixed-wing operators.",
+      "Avionieer Engineering Services provides air ambulance interior configuration, medical-equipment integration, and cabin modification support for helicopter and fixed-wing operators.",
   },
 
   // ─── 4. Spectrum Aeromed Integration ─────────────────────────────────────
@@ -363,7 +363,7 @@ export const services: Service[] = [
     tagline:
       "Engineering integration support for air ambulance and medical-interior equipment",
     overview:
-      "Avianor Engineering provides integration support for compatible medical-interior and air ambulance equipment, including Spectrum Aeromed systems where specified by the customer and permitted by applicable project approvals. Spectrum Aeromed is a third-party brand. Avianor Engineering does not represent, distribute, or act as an authorized agent for Spectrum Aeromed.",
+      "Avionieer Engineering Services provides integration support for compatible medical-interior and air ambulance equipment, including Spectrum Aeromed systems where specified by the customer and permitted by applicable project approvals. Spectrum Aeromed is a third-party brand. Avionieer Engineering Services does not represent, distribute, or act as an authorized agent for Spectrum Aeromed.",
     iconName: "HeartPulse",
     capabilities: [
       {
@@ -435,13 +435,13 @@ export const services: Service[] = [
     testingAndDocumentation:
       "Testing verifies equipment mounting integrity and electrical interface function. Documentation supports ongoing maintenance and configuration control.",
     disclaimer:
-      "Spectrum Aeromed is a registered trademark of its respective owner. Avianor Engineering does not imply endorsement, partnership, distributorship, or authorization by Spectrum Aeromed or any third party. Integration work is subject to applicable approval requirements determined on a project-specific basis.",
+      "Spectrum Aeromed is a registered trademark of its respective owner. Avionieer Engineering Services does not imply endorsement, partnership, distributorship, or authorization by Spectrum Aeromed or any third party. Integration work is subject to applicable approval requirements determined on a project-specific basis.",
     relatedServiceSlugs: [
       "air-ambulance-solutions",
       "aircraft-parts-manufacturing",
     ],
     metaDescription:
-      "Avianor Engineering provides engineering integration support for air ambulance and medical-interior equipment, including Spectrum Aeromed systems where applicable.",
+      "Avionieer Engineering Services provides engineering integration support for air ambulance and medical-interior equipment, including Spectrum Aeromed systems where applicable.",
   },
 
   // ─── 5. Avionics Repair & Wiring Harnesses ───────────────────────────────
@@ -452,7 +452,7 @@ export const services: Service[] = [
     tagline:
       "Troubleshooting, bench inspection, harness fabrication, and installation support",
     overview:
-      "Avianor Engineering provides avionics troubleshooting, bench inspection, connector repair, and complete wiring harness design and fabrication services. Projects cover fault isolation, harness replacement, new installation support, and configuration-controlled documentation.",
+      "Avionieer Engineering Services provides avionics troubleshooting, bench inspection, connector repair, and complete wiring harness design and fabrication services. Projects cover fault isolation, harness replacement, new installation support, and configuration-controlled documentation.",
     iconName: "CircuitBoard",
     capabilities: [
       {
@@ -564,7 +564,7 @@ export const services: Service[] = [
       "avionics-test-bench",
     ],
     metaDescription:
-      "Avianor Engineering offers avionics troubleshooting, bench inspection, connector repair, and custom wiring harness design and fabrication services.",
+      "Avionieer Engineering Services offers avionics troubleshooting, bench inspection, connector repair, and custom wiring harness design and fabrication services.",
   },
 
   // ─── 6. Weather Radar Installation ───────────────────────────────────────
@@ -575,7 +575,7 @@ export const services: Service[] = [
     tagline:
       "Weather radar installation, antenna integration, and ground-test support",
     overview:
-      "Avianor Engineering provides engineering and installation support for aircraft weather radar systems. Projects cover equipment selection support, antenna and display integration, radome considerations, wiring, and ground testing.",
+      "Avionieer Engineering Services provides engineering and installation support for aircraft weather radar systems. Projects cover equipment selection support, antenna and display integration, radome considerations, wiring, and ground testing.",
     iconName: "Radar",
     capabilities: [
       {
@@ -679,7 +679,7 @@ export const services: Service[] = [
       "avionics-installation",
     ],
     metaDescription:
-      "Avianor Engineering provides weather radar installation, antenna integration, wiring, and ground testing support for aircraft operators.",
+      "Avionieer Engineering Services provides weather radar installation, antenna integration, wiring, and ground testing support for aircraft operators.",
   },
 
   // ─── 7. GPS Installation ─────────────────────────────────────────────────
@@ -689,7 +689,7 @@ export const services: Service[] = [
     shortTitle: "GPS Installation",
     tagline: "GPS receiver, antenna, and navigation-system integration",
     overview:
-      "Avianor Engineering provides GPS equipment installation, antenna integration, and navigation-system interface engineering support. Projects cover equipment mounting, wiring, display integration, and functional testing.",
+      "Avionieer Engineering Services provides GPS equipment installation, antenna integration, and navigation-system interface engineering support. Projects cover equipment mounting, wiring, display integration, and functional testing.",
     iconName: "Navigation",
     capabilities: [
       {
@@ -790,7 +790,7 @@ export const services: Service[] = [
       "analog-to-digital-modernization",
     ],
     metaDescription:
-      "Avianor Engineering provides GPS receiver installation, antenna integration, and navigation-system interface support for aircraft operators.",
+      "Avionieer Engineering Services provides GPS receiver installation, antenna integration, and navigation-system interface support for aircraft operators.",
   },
 
   // ─── 8. Analog-to-Digital Modernization ──────────────────────────────────
@@ -800,7 +800,7 @@ export const services: Service[] = [
     shortTitle: "Analog-to-Digital Modernization",
     tagline: "Upgrading legacy analog instruments to modern digital displays",
     overview:
-      "Avianor Engineering provides engineering support for replacing or augmenting legacy analog cockpit instruments with digital display systems. Projects address legacy instrument assessment, display integration, sensor compatibility, and wiring modifications.",
+      "Avionieer Engineering Services provides engineering support for replacing or augmenting legacy analog cockpit instruments with digital display systems. Projects address legacy instrument assessment, display integration, sensor compatibility, and wiring modifications.",
     iconName: "Gauge",
     capabilities: [
       {
@@ -909,7 +909,7 @@ export const services: Service[] = [
       "avionics-repair-wiring",
     ],
     metaDescription:
-      "Avianor Engineering provides analog-to-digital cockpit modernization, including legacy instrument assessment, digital display integration, and wiring modification support.",
+      "Avionieer Engineering Services provides analog-to-digital cockpit modernization, including legacy instrument assessment, digital display integration, and wiring modification support.",
   },
 
   // ─── 9. Aircraft Parts Manufacturing ─────────────────────────────────────
@@ -920,7 +920,7 @@ export const services: Service[] = [
     tagline:
       "Drawing-controlled fabrication of aircraft components, brackets, and hardware",
     overview:
-      "Avianor Engineering designs and fabricates aircraft parts and components in support of modification, repair, and integration projects. Manufacturing scope includes prototype components, sheet-metal parts, machined hardware, electrical panels, and wiring harnesses. Material certification, production status, and airworthiness eligibility depend on the approved project and manufacturing process.",
+      "Avionieer Engineering Services designs and fabricates aircraft parts and components in support of modification, repair, and integration projects. Manufacturing scope includes prototype components, sheet-metal parts, machined hardware, electrical panels, and wiring harnesses. Material certification, production status, and airworthiness eligibility depend on the approved project and manufacturing process.",
     iconName: "Factory",
     capabilities: [
       {
@@ -1025,7 +1025,7 @@ export const services: Service[] = [
       "air-ambulance-solutions",
     ],
     metaDescription:
-      "Avianor Engineering provides aircraft part and component manufacturing including brackets, sheet-metal parts, electrical panels, and wiring harnesses under drawing control.",
+      "Avionieer Engineering Services provides aircraft part and component manufacturing including brackets, sheet-metal parts, electrical panels, and wiring harnesses under drawing control.",
   },
 
   // ─── 10. Avionics Test Bench Engineering ─────────────────────────────────
@@ -1036,7 +1036,7 @@ export const services: Service[] = [
     tagline:
       "Custom test-bench design, harness-testing fixtures, and diagnostic tooling",
     overview:
-      "Avianor Engineering designs and builds custom avionics test benches and test fixtures for avionics equipment evaluation, harness testing, and system simulation. Test benches are developed to project-specific requirements covering power, signal, interface simulation, and measurement.",
+      "Avionieer Engineering Services designs and builds custom avionics test benches and test fixtures for avionics equipment evaluation, harness testing, and system simulation. Test benches are developed to project-specific requirements covering power, signal, interface simulation, and measurement.",
     iconName: "MonitorCog",
     capabilities: [
       {
@@ -1139,7 +1139,7 @@ export const services: Service[] = [
       "aircraft-parts-manufacturing",
     ],
     metaDescription:
-      "Avianor Engineering designs and builds custom avionics test benches, harness-testing fixtures, breakout boxes, and diagnostic tooling for aviation maintenance and integration programs.",
+      "Avionieer Engineering Services designs and builds custom avionics test benches, harness-testing fixtures, breakout boxes, and diagnostic tooling for aviation maintenance and integration programs.",
   },
 ];
 

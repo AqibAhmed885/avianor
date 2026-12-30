@@ -16,7 +16,7 @@ export const generateMetadata = (): Metadata =>
   buildMetadata({
     title: "Capabilities",
     description:
-      "Explore Avianor Engineering's full range of aviation engineering capabilities — systems engineering, integration, electrical and wiring, manufacturing, testing and verification, and documentation support.",
+      "Explore Avionieer Engineering Services's full range of aviation engineering capabilities — systems engineering, integration, electrical and wiring, manufacturing, testing and verification, and documentation support.",
     path: "/capabilities",
   });
 
@@ -116,7 +116,7 @@ export default function CapabilitiesPage() {
             </span>
           </>
         }
-        description="Avianor Engineering applies disciplined engineering methods across the complete modification lifecycle — from requirements definition and system architecture through integration, manufacturing, testing, documentation, and continued technical support."
+        description="Avionieer Engineering Services applies disciplined engineering methods across the complete modification lifecycle — from requirements definition and system architecture through integration, manufacturing, testing, documentation, and continued technical support."
         imageSrc="/images/heroes/capabilities.jpg"
         imageAlt="Aerospace engineer reviewing aircraft avionics and wiring"
       >
@@ -156,7 +156,7 @@ export default function CapabilitiesPage() {
             label="Our Process"
             heading="Engineering Workflow"
             headingAs="h2"
-            body="Every Avianor Engineering project follows a structured workflow designed to ensure technical rigour, clear communication, and accountable delivery at each stage."
+            body="Every Avionieer Engineering Services project follows a structured workflow designed to ensure technical rigour, clear communication, and accountable delivery at each stage."
             align="center"
             className="mx-auto mb-14"
           />
@@ -198,7 +198,7 @@ export default function CapabilitiesPage() {
             label="Quick Reference"
             heading="Full Capabilities Index"
             headingAs="h2"
-            body="A complete list of individual capabilities across all Avianor Engineering domains."
+            body="A complete list of individual capabilities across all Avionieer Engineering Services domains."
             align="center"
             className="mx-auto mb-12"
           />
@@ -241,7 +241,7 @@ export default function CapabilitiesPage() {
       {/* ------------------------------------------------------------------ */}
       <ContactCta
         heading="Need engineering support for your aircraft project?"
-        body="Talk to the Avianor Engineering team about how our capabilities apply to your specific aircraft, modification scope, and operational requirements."
+        body="Talk to the Avionieer Engineering Services team about how our capabilities apply to your specific aircraft, modification scope, and operational requirements."
         primaryLabel="Request a Consultation"
         primaryHref="/contact"
         secondaryLabel="View Our Services"

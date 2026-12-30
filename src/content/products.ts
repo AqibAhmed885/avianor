@@ -8,7 +8,7 @@ export const products: Product[] = [
     tagline:
       "Custom wiring harnesses designed and fabricated to drawing-controlled standards",
     overview:
-      "Avianor Engineering designs and fabricates custom avionics wiring harnesses for aircraft modification, integration, and repair projects. Harnesses are produced against engineering drawings with controlled revision, appropriate materials, and professional finishing including looming, labeling, and termination.",
+      "Avionieer Engineering Services designs and fabricates custom avionics wiring harnesses for aircraft modification, integration, and repair projects. Harnesses are produced against engineering drawings with controlled revision, appropriate materials, and professional finishing including looming, labeling, and termination.",
     iconName: "Cable",
     applications: [
       { title: "Avionics system installations" },
@@ -74,7 +74,7 @@ export const products: Product[] = [
       "Final configuration, material specification, and applicable technical standards are determined for each project. Airworthiness eligibility depends on the approved project and applicable regulatory pathway.",
     relatedServiceSlugs: ["avionics-repair-wiring", "avionics-installation"],
     metaDescription:
-      "Avianor Engineering provides custom avionics wiring harnesses designed and fabricated to drawing-controlled standards for aircraft modification and integration projects.",
+      "Avionieer Engineering Services provides custom avionics wiring harnesses designed and fabricated to drawing-controlled standards for aircraft modification and integration projects.",
   },
   {
     slug: "aircraft-electrical-panels",
@@ -83,7 +83,7 @@ export const products: Product[] = [
     tagline:
       "Custom electrical and circuit-breaker panels fabricated to engineering specifications",
     overview:
-      "Avianor Engineering designs and fabricates custom aircraft electrical panels, circuit-breaker panels, and control panels for modification and integration projects. Panels are manufactured to engineering drawings with dimensional inspection and appropriate finish.",
+      "Avionieer Engineering Services designs and fabricates custom aircraft electrical panels, circuit-breaker panels, and control panels for modification and integration projects. Panels are manufactured to engineering drawings with dimensional inspection and appropriate finish.",
     iconName: "LayoutPanel",
     applications: [
       { title: "Aircraft modification programs" },
@@ -149,7 +149,7 @@ export const products: Product[] = [
       "avionics-repair-wiring",
     ],
     metaDescription:
-      "Avianor Engineering designs and fabricates custom aircraft electrical and circuit-breaker panels for modification and integration programs.",
+      "Avionieer Engineering Services designs and fabricates custom aircraft electrical and circuit-breaker panels for modification and integration programs.",
   },
   {
     slug: "equipment-mounting-solutions",
@@ -158,7 +158,7 @@ export const products: Product[] = [
     tagline:
       "Custom brackets, racks, and mounting hardware for aircraft equipment integration",
     overview:
-      "Avianor Engineering designs and fabricates custom equipment mounting hardware for aircraft avionics, medical equipment, and mission systems. Solutions are engineered to drawing-controlled standards with structural interface considerations appropriate to the aircraft and installation.",
+      "Avionieer Engineering Services designs and fabricates custom equipment mounting hardware for aircraft avionics, medical equipment, and mission systems. Solutions are engineered to drawing-controlled standards with structural interface considerations appropriate to the aircraft and installation.",
     iconName: "Wrench",
     applications: [
       { title: "Avionics equipment mounting" },
@@ -219,7 +219,7 @@ export const products: Product[] = [
       "air-ambulance-solutions",
     ],
     metaDescription:
-      "Avianor Engineering designs and fabricates custom equipment mounting solutions — brackets, racks, and hardware for aircraft avionics and mission equipment integration.",
+      "Avionieer Engineering Services designs and fabricates custom equipment mounting solutions — brackets, racks, and hardware for aircraft avionics and mission equipment integration.",
   },
   {
     slug: "avionics-test-benches",
@@ -228,7 +228,7 @@ export const products: Product[] = [
     tagline:
       "Custom test benches and diagnostic tooling for avionics evaluation and harness testing",
     overview:
-      "Avianor Engineering designs and builds custom avionics test benches tailored to specific equipment, interface, and test requirements. Solutions range from simple harness-continuity fixtures to multi-interface system test platforms.",
+      "Avionieer Engineering Services designs and builds custom avionics test benches tailored to specific equipment, interface, and test requirements. Solutions range from simple harness-continuity fixtures to multi-interface system test platforms.",
     iconName: "MonitorCog",
     applications: [
       { title: "Avionics unit functional testing" },
@@ -285,7 +285,7 @@ export const products: Product[] = [
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
     relatedServiceSlugs: ["avionics-test-bench", "avionics-repair-wiring"],
     metaDescription:
-      "Avianor Engineering designs and builds custom avionics test benches, harness fixtures, and breakout boxes for aviation maintenance and integration programs.",
+      "Avionieer Engineering Services designs and builds custom avionics test benches, harness fixtures, and breakout boxes for aviation maintenance and integration programs.",
   },
   {
     slug: "breakout-interface-boxes",
@@ -294,7 +294,7 @@ export const products: Product[] = [
     tagline:
       "Custom connector access and signal interface boxes for test and integration",
     overview:
-      "Avianor Engineering designs and fabricates custom breakout boxes and interface boxes for aircraft and avionics test programs. Solutions provide connector access, signal distribution, and monitoring points for troubleshooting and acceptance testing.",
+      "Avionieer Engineering Services designs and fabricates custom breakout boxes and interface boxes for aircraft and avionics test programs. Solutions provide connector access, signal distribution, and monitoring points for troubleshooting and acceptance testing.",
     iconName: "Network",
     applications: [
       { title: "Avionics system troubleshooting" },
@@ -339,7 +339,7 @@ export const products: Product[] = [
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
     relatedServiceSlugs: ["avionics-test-bench", "avionics-repair-wiring"],
     metaDescription:
-      "Avianor Engineering designs and fabricates custom breakout boxes and interface boxes for avionics test, troubleshooting, and integration programs.",
+      "Avionieer Engineering Services designs and fabricates custom breakout boxes and interface boxes for avionics test, troubleshooting, and integration programs.",
   },
   {
     slug: "medical-equipment-mounting",
@@ -348,7 +348,7 @@ export const products: Product[] = [
     tagline:
       "Engineered mounting hardware for aircraft medical equipment integration",
     overview:
-      "Avianor Engineering designs and fabricates mounting hardware for medical equipment integration in air ambulance and medevac aircraft. Hardware is engineered to the specific aircraft structure and medical equipment requirements on a project-specific basis.",
+      "Avionieer Engineering Services designs and fabricates mounting hardware for medical equipment integration in air ambulance and medevac aircraft. Hardware is engineered to the specific aircraft structure and medical equipment requirements on a project-specific basis.",
     iconName: "HeartPulse",
     applications: [
       { title: "Air ambulance helicopter conversions" },
@@ -396,7 +396,7 @@ export const products: Product[] = [
       "spectrum-aeromed-integration",
     ],
     metaDescription:
-      "Avianor Engineering designs and fabricates aircraft medical equipment mounting hardware for air ambulance and medevac aircraft conversions.",
+      "Avionieer Engineering Services designs and fabricates aircraft medical equipment mounting hardware for air ambulance and medevac aircraft conversions.",
   },
   {
     slug: "aircraft-modification-kits",
@@ -405,7 +405,7 @@ export const products: Product[] = [
     tagline:
       "Engineered component kits supporting aircraft modification programs",
     overview:
-      "Avianor Engineering designs and assembles engineering modification kits supporting aircraft modification programs. Kits are assembled against defined component lists with appropriate documentation for the installation scope.",
+      "Avionieer Engineering Services designs and assembles engineering modification kits supporting aircraft modification programs. Kits are assembled against defined component lists with appropriate documentation for the installation scope.",
     iconName: "PackageOpen",
     applications: [
       { title: "NVG modification component packages" },
@@ -445,7 +445,7 @@ export const products: Product[] = [
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
     relatedServiceSlugs: ["aircraft-parts-manufacturing", "nvg-modifications"],
     metaDescription:
-      "Avianor Engineering assembles engineered aircraft modification kits for NVG, avionics, and medical conversion programs.",
+      "Avionieer Engineering Services assembles engineered aircraft modification kits for NVG, avionics, and medical conversion programs.",
   },
   {
     slug: "analog-to-digital-interface-solutions",
@@ -454,7 +454,7 @@ export const products: Product[] = [
     tagline:
       "Interface converter and signal adaptation solutions for cockpit modernization",
     overview:
-      "Avianor Engineering engineers analog-to-digital interface solutions supporting cockpit modernization programs. Solutions address signal conversion, data bus bridging, and interface adaptation between legacy analog sensors and modern digital avionics systems.",
+      "Avionieer Engineering Services engineers analog-to-digital interface solutions supporting cockpit modernization programs. Solutions address signal conversion, data bus bridging, and interface adaptation between legacy analog sensors and modern digital avionics systems.",
     iconName: "ArrowLeftRight",
     applications: [
       { title: "Legacy aircraft digital display integration" },
@@ -502,7 +502,7 @@ export const products: Product[] = [
       "avionics-repair-wiring",
     ],
     metaDescription:
-      "Avianor Engineering provides analog-to-digital signal interface solutions for aircraft cockpit modernization and legacy sensor integration programs.",
+      "Avionieer Engineering Services provides analog-to-digital signal interface solutions for aircraft cockpit modernization and legacy sensor integration programs.",
   },
   {
     slug: "custom-brackets-fabricated-components",
@@ -511,7 +511,7 @@ export const products: Product[] = [
     tagline:
       "Precision-fabricated brackets, plates, and components for aircraft applications",
     overview:
-      "Avianor Engineering designs and fabricates custom brackets, plates, enclosures, and structural components for aircraft modification and integration projects. All components are produced to drawing-controlled standards with dimensional inspection.",
+      "Avionieer Engineering Services designs and fabricates custom brackets, plates, enclosures, and structural components for aircraft modification and integration projects. All components are produced to drawing-controlled standards with dimensional inspection.",
     iconName: "Shapes",
     applications: [
       { title: "Avionics equipment support brackets" },
@@ -560,7 +560,7 @@ export const products: Product[] = [
       "equipment-mounting-solutions",
     ],
     metaDescription:
-      "Avianor Engineering designs and fabricates custom brackets, mounting plates, and structural components for aircraft modification and integration projects.",
+      "Avionieer Engineering Services designs and fabricates custom brackets, mounting plates, and structural components for aircraft modification and integration projects.",
   },
   {
     slug: "diagnostic-maintenance-tooling",
@@ -569,7 +569,7 @@ export const products: Product[] = [
     tagline:
       "Custom diagnostic tools and maintenance aids for aircraft and avionics programs",
     overview:
-      "Avianor Engineering designs and fabricates custom diagnostic and maintenance tooling for aircraft and avionics systems. Tooling supports fault isolation, system monitoring, and acceptance testing for maintenance organizations and integration programs.",
+      "Avionieer Engineering Services designs and fabricates custom diagnostic and maintenance tooling for aircraft and avionics systems. Tooling supports fault isolation, system monitoring, and acceptance testing for maintenance organizations and integration programs.",
     iconName: "Wrench",
     applications: [
       { title: "Avionics system fault isolation" },
@@ -608,7 +608,7 @@ export const products: Product[] = [
       "Final configuration, eligibility, installation data, and approval requirements are determined for each aircraft and project.",
     relatedServiceSlugs: ["avionics-test-bench", "avionics-repair-wiring"],
     metaDescription:
-      "Avianor Engineering designs and fabricates custom diagnostic and maintenance tooling for aircraft avionics systems and maintenance organizations.",
+      "Avionieer Engineering Services designs and fabricates custom diagnostic and maintenance tooling for aircraft avionics systems and maintenance organizations.",
   },
 ];
 

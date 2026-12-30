@@ -27,7 +27,7 @@ export function Logo({
     <Link
       href="/"
       className="inline-flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-indigo focus-visible:ring-offset-2 rounded"
-      aria-label="Avianor Engineering — Home"
+      aria-label="Avionieer Engineering Services — Home"
     >
       {mark}
     </Link>
@@ -47,7 +47,7 @@ function LogoImage({
     return (
       <Image
         src={inverted ? "/brand/logo.png" : "/brand/logo.png"}
-        alt="Avianor Engineering"
+        alt="Avionieer Engineering Services"
         width={40}
         height={40}
         className={cn("h-10 w-auto", className)}
@@ -60,7 +60,7 @@ function LogoImage({
     return (
       <Image
         src={inverted ? "/brand/logo.png" : "/brand/logo.png"}
-        alt="Avianor Engineering"
+        alt="Avionieer Engineering Services"
         width={140}
         height={32}
         className={cn("h-8 w-auto", className)}
@@ -73,7 +73,7 @@ function LogoImage({
   return (
     <Image
       src={inverted ? "/brand/logo.png" : "/brand/logo.png"}
-      alt="Avianor Engineering"
+      alt="Avionieer Engineering Services"
       width={180}
       height={40}
       className={cn("h-12 w-auto", className)}

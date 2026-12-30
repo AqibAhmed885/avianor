@@ -12,7 +12,7 @@ interface ContactCtaProps {
 
 export function ContactCta({
   heading = "Planning an aircraft modification or avionics upgrade?",
-  body = "Contact the Avianor Engineering team to discuss your project requirements, timeline, and technical scope.",
+  body = "Contact the Avionieer Engineering Services team to discuss your project requirements, timeline, and technical scope.",
   primaryLabel = "Request a Consultation",
   primaryHref = "/contact",
   secondaryLabel = "Contact Engineering",

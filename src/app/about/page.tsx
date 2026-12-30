@@ -15,7 +15,7 @@ export const generateMetadata = (): Metadata =>
   buildMetadata({
     title: "About",
     description:
-      "Learn about Avianor Engineering — an aviation engineering company focused on aircraft systems modification, integration, repair, manufacturing, testing, and technical support.",
+      "Learn about Avionieer Engineering Services — an aviation engineering company focused on aircraft systems modification, integration, repair, manufacturing, testing, and technical support.",
     path: "/about",
   });
 
@@ -149,7 +149,7 @@ export default function AboutPage() {
             </span>
           </>
         }
-        description="Avianor Engineering was founded to close the gap between complex aircraft modification requirements and the engineering rigour needed to deliver them safely and reliably. We support operators from initial requirements through post-delivery support."
+        description="Avionieer Engineering Services was founded to close the gap between complex aircraft modification requirements and the engineering rigour needed to deliver them safely and reliably. We support operators from initial requirements through post-delivery support."
         imageSrc="/images/heroes/about.jpg"
         imageAlt="Modern business aircraft inside an engineering hangar"
       />
@@ -189,7 +189,7 @@ export default function AboutPage() {
 
           <div className="space-y-6 text-base leading-relaxed text-body/80">
             <p>
-              Avianor Engineering is an aviation engineering company
+              Avionieer Engineering Services is an aviation engineering company
               specialising in aircraft systems modification, avionics
               integration, component repair, parts manufacturing, functional
               testing, and technical support. Founded in{" "}
@@ -346,7 +346,7 @@ export default function AboutPage() {
               />
               <div className="space-y-5 text-base leading-relaxed text-body/80">
                 <p>
-                  At Avianor Engineering, engineering decisions are not made
+                  At Avionieer Engineering Services, engineering decisions are not made
                   informally. Every modification, integration, or repair project
                   begins with a clear understanding of the aircraft&apos;s
                   existing systems, the applicable documentation baseline, and
@@ -412,7 +412,7 @@ export default function AboutPage() {
             label="Who We Serve"
             heading="Aviation Markets"
             headingAs="h2"
-            body="Avianor Engineering works with operators, MROs, and programme managers across a range of civil and government aviation segments."
+            body="Avionieer Engineering Services works with operators, MROs, and programme managers across a range of civil and government aviation segments."
             align="center"
             className="mx-auto mb-14"
           />
@@ -460,7 +460,7 @@ export default function AboutPage() {
 
           <div className="space-y-5 text-base leading-relaxed text-body/80">
             <p>
-              All engineering work at Avianor Engineering is conducted with
+              All engineering work at Avionieer Engineering Services is conducted with
               reference to applicable aircraft documentation — including
               aircraft maintenance manuals, wiring diagrams, structural repair
               manuals, component maintenance manuals, and type-specific
@@ -486,7 +486,7 @@ export default function AboutPage() {
             <p>
               Safety and airworthiness responsibility for any completed
               modification remains with the applicable regulatory authority and
-              the aircraft owner-operator. Avianor Engineering provides
+              the aircraft owner-operator. Avionieer Engineering Services provides
               engineering services in support of modification programmes and
               does not make regulatory conformity or certification claims on
               behalf of clients.
@@ -496,7 +496,7 @@ export default function AboutPage() {
       </section>
 
       {/* ------------------------------------------------------------------ */}
-      {/* Why Avianor                                                         */}
+      {/* Why AES                                                         */}
       {/* ------------------------------------------------------------------ */}
       <section
         className="bg-brand-midnight py-20 sm:py-24"
@@ -509,8 +509,8 @@ export default function AboutPage() {
         />
         <Container className="relative z-10">
           <SectionHeading
-            label="Why Avianor"
-            heading="Why Operators Choose Avianor Engineering"
+            label="Why AES"
+            heading="Why Operators Choose Avionieer Engineering Services"
             headingAs="h2"
             inverted
             align="center"
@@ -547,7 +547,7 @@ export default function AboutPage() {
       {/* ------------------------------------------------------------------ */}
       <ContactCta
         heading="Ready to discuss your next aircraft project?"
-        body="Contact the Avianor Engineering team to talk through your requirements, timeline, and technical scope. We'll tell you honestly what we can do."
+        body="Contact the Avionieer Engineering Services team to talk through your requirements, timeline, and technical scope. We'll tell you honestly what we can do."
         primaryLabel="Request a Consultation"
         primaryHref="/contact"
         secondaryLabel="View Our Services"

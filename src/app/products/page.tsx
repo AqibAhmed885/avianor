@@ -87,7 +87,7 @@ export default function ProductsPage() {
       {/* ── Contact CTA ───────────────────────────────────────────────────── */}
       <ContactCta
         heading="Need an engineered solution for your program?"
-        body="Contact the Avianor Engineering team to discuss your product requirements, aircraft type, and project scope."
+        body="Contact the Avionieer Engineering Services team to discuss your product requirements, aircraft type, and project scope."
       />
     </>
   );

@@ -196,7 +196,7 @@ export function CapabilitiesSection() {
             id="capabilities-section-heading"
             label="Engineering Capabilities"
             heading="What Our Engineering Team Covers"
-            body="Avianor Engineering applies engineering discipline across the full modification lifecycle — from requirements definition through documentation and continued support."
+            body="Avionieer Engineering Services applies engineering discipline across the full modification lifecycle — from requirements definition through documentation and continued support."
             className="mx-auto mb-14 max-w-3xl text-center"
           />
         </motion.div>
@@ -495,7 +495,7 @@ export function CapabilitiesSection() {
                   </motion.div> */}
 
                   <p className="mb-2 text-base font-semibold uppercase  text-[#4158C9]">
-                    Avioineer
+                    AES
                   </p>
 
                   <h3 className="text-[22px] font-bold leading-[1.15] text-[#132247]">

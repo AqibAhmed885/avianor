@@ -9,7 +9,7 @@ import { Container } from "@/components/ui/container";
 gsap.registerPlugin(ScrollTrigger);
 
 const paragraphs = [
-  `Avianor Engineering is a Canadian aviation engineering firm
+  `Avionieer Engineering Services is a Canadian aviation engineering firm
   specializing in aircraft systems modification, avionics
   integration, and specialized aviation solutions. We work across
   a range of fixed-wing and rotary-wing platforms, providing

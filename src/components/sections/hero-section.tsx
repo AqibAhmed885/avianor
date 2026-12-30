@@ -234,7 +234,7 @@ export function HeroSection() {
               lg:text-xl
             "
           >
-            Avianor Engineering provides aircraft modification, avionics
+            Avionieer Engineering Services provides aircraft modification, avionics
             integration, medical aviation, manufacturing, repair, and testing
             solutions designed around operational reliability.
           </p>

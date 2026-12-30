@@ -328,7 +328,7 @@ export default async function ProductPage({
       {/* ── Contact CTA ───────────────────────────────────────────────────── */}
       <ContactCta
         heading="Ready to configure this solution for your program?"
-        body="Contact the Avianor Engineering team to discuss your project requirements, aircraft type, and applicable approval pathway."
+        body="Contact the Avionieer Engineering Services team to discuss your project requirements, aircraft type, and applicable approval pathway."
       />
     </>
   );

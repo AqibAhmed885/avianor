@@ -12,7 +12,7 @@ import { InnerPageHero } from "@/components/sections/inner-page-hero";
 export const metadata: Metadata = buildMetadata({
   title: "Quality and Safety Engineering",
   description:
-    "Avianor Engineering applies structured quality and safety engineering principles across every aircraft modification, avionics integration, and manufacturing project — from requirements traceability through inspection, testing, and continued support.",
+    "Avionieer Engineering Services applies structured quality and safety engineering principles across every aircraft modification, avionics integration, and manufacturing project — from requirements traceability through inspection, testing, and continued support.",
   path: "/quality",
 });
 
@@ -82,7 +82,7 @@ const qualityPrinciples = [
   {
     title: "Continued Support",
     description:
-      "Avianor Engineering provides ongoing technical support following project delivery to assist operators and maintenance organizations with questions relating to the delivered work.",
+      "Avionieer Engineering Services provides ongoing technical support following project delivery to assist operators and maintenance organizations with questions relating to the delivered work.",
     iconName: "LifeBuoy",
   },
 ] as const;
@@ -97,7 +97,7 @@ export default function QualityPage() {
         id="quality-hero-heading"
         label="Quality &amp; Safety"
         title="Quality and Safety Engineering"
-        description="Avianor Engineering applies structured quality and safety engineering principles across every project — from requirements traceability and controlled documentation through inspection, functional testing, and continued support after delivery."
+        description="Avionieer Engineering Services applies structured quality and safety engineering principles across every project — from requirements traceability and controlled documentation through inspection, functional testing, and continued support after delivery."
         imageSrc="/images/heroes/quality.jpg"
         imageAlt="Aviation quality inspector measuring an aircraft component"
       />
@@ -112,7 +112,7 @@ export default function QualityPage() {
             id="quality-principles-heading"
             label="Engineering Principles"
             heading="Our Quality Principles"
-            body="Eleven core principles guide how Avianor Engineering approaches quality and safety across every project, regardless of scope or aircraft type."
+            body="Eleven core principles guide how Avionieer Engineering Services approaches quality and safety across every project, regardless of scope or aircraft type."
             className="mb-14"
           />
 
@@ -158,7 +158,7 @@ export default function QualityPage() {
               </span>
               Applicable regulatory requirements, approval pathways, and
               authorized release documentation vary by aircraft, modification,
-              operator, and jurisdiction. Avianor Engineering works with project
+              operator, and jurisdiction. Avionieer Engineering Services works with project
               stakeholders to identify and address the applicable requirements
               for each program on a project-specific basis.
             </p>
@@ -176,7 +176,7 @@ export default function QualityPage() {
             id="engineering-standards-heading"
             label="Engineering Standards"
             heading="How We Work"
-            body="The practices that define Avianor Engineering's approach to technical work."
+            body="The practices that define Avionieer Engineering Services's approach to technical work."
             className="mb-10"
           />
 
@@ -209,7 +209,7 @@ export default function QualityPage() {
               test plans or acceptance checklists. Ground testing, functional
               verification, and inspection results are recorded and retained as
               part of the project documentation package. Where post-delivery
-              technical questions arise, Avianor Engineering remains accessible
+              technical questions arise, Avionieer Engineering Services remains accessible
               to support operators and maintenance organizations with the
               information and documentation needed to address those questions.
             </p>
@@ -220,7 +220,7 @@ export default function QualityPage() {
       {/* ── Contact CTA ───────────────────────────────────────────────────── */}
       <ContactCta
         heading="Questions about our engineering quality approach?"
-        body="Contact the Avianor Engineering team to discuss your project requirements and how our quality processes apply to your program."
+        body="Contact the Avionieer Engineering Services team to discuss your project requirements and how our quality processes apply to your program."
       />
     </>
   );

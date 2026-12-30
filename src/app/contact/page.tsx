@@ -12,7 +12,7 @@ import { Mail, Phone, MapPin, Clock } from "lucide-react";
 export const metadata: Metadata = buildMetadata({
   title: "Contact",
   description:
-    "Contact the Avianor Engineering team to discuss aircraft modification, avionics integration, and engineering project requirements.",
+    "Contact the Avionieer Engineering Services team to discuss aircraft modification, avionics integration, and engineering project requirements.",
   path: "/contact",
 });
 
@@ -29,7 +29,7 @@ export default function ContactPage() {
         id="contact-hero-heading"
         label="Get in Touch"
         title="Start a Project Conversation"
-        description="Reach out to the Avianor Engineering team to discuss your aircraft, modification requirements, and project scope. We respond to all inquiries."
+        description="Reach out to the Avionieer Engineering Services team to discuss your aircraft, modification requirements, and project scope. We respond to all inquiries."
         imageSrc="/images/heroes/contact.jpg"
         imageAlt="Aviation engineering consultation beside an aircraft hangar"
       />

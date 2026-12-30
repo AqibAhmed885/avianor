@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Avianor brand palette
+        // AES brand palette
         midnight: "#0B193D",
         indigo: {
           flight: "#354DA6",
