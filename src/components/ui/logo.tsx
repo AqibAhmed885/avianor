@@ -46,7 +46,7 @@ function LogoImage({
   if (variant === "mark") {
     return (
       <Image
-        src={inverted ? "/brand/logo.png" : "/brand/logo.png"}
+        src="/brand/logo-mark.png"
         alt="Avionieer Engineering Services"
         width={40}
         height={40}
@@ -59,11 +59,11 @@ function LogoImage({
   if (variant === "wordmark") {
     return (
       <Image
-        src={inverted ? "/brand/logo.png" : "/brand/logo.png"}
+        src={inverted ? "/brand/logo-white.png" : "/brand/logo.png"}
         alt="Avionieer Engineering Services"
         width={140}
         height={32}
-        className={cn("h-8 w-auto", className)}
+        className={cn("h-10 w-auto max-w-full object-contain", className)}
         priority
       />
     );
@@ -72,11 +72,11 @@ function LogoImage({
   // Default: full lockup
   return (
     <Image
-      src={inverted ? "/brand/logo.png" : "/brand/logo.png"}
+      src={inverted ? "/brand/logo-white.png" : "/brand/logo.png"}
       alt="Avionieer Engineering Services"
-      width={180}
-      height={40}
-      className={cn("h-12 w-auto", className)}
+      width={169}
+      height={60}
+      className={cn("h-12 w-auto max-w-full object-contain sm:h-14 lg:h-11 xl:h-14", className)}
       priority
     />
   );

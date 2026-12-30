@@ -205,7 +205,7 @@ export default function AboutPage() {
             <p>
               Based in{" "}
               <strong className="font-semibold text-brand-midnight">
-                [LOCATION — PLACEHOLDER]
+                Office No 27, Third Floor, Faisal Shopping Plaza, Opp. GPO Saddar, Rawalpindi
               </strong>
               , our team brings experience across fixed-wing and rotary-wing
               platforms, covering commercial, business, helicopter, medevac, and

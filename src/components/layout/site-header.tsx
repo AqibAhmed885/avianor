@@ -118,7 +118,7 @@ export function SiteHeader() {
         <motion.div
           initial={false}
           animate={{
-            width: collapsed ? 184 : "100%",
+            width: collapsed ? 220 : "100%",
             height: collapsed ? 58 : 72,
             borderRadius: collapsed ? 999 : 20,
           }}
@@ -164,7 +164,7 @@ export function SiteHeader() {
                 className="
                   grid
                   h-full
-                  grid-cols-[1fr_auto_1fr]
+                  grid-cols-[1fr_auto_1fr] lg:gap-x-3
                   items-center
 
                   px-4

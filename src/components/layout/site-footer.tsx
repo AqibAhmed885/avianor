@@ -30,9 +30,13 @@ export function SiteFooter() {
               >
                 {siteConfig.phone}
               </ContactLine>
-              <ContactLine icon="map">
-                {siteConfig.address.city}, {siteConfig.address.province}
+              <ContactLine
+                icon="phone"
+                href={`tel:${siteConfig.landline.replace(/-/g, "")}`}
+              >
+                {siteConfig.landline}
               </ContactLine>
+              <ContactLine icon="map">{siteConfig.address.full}</ContactLine>
             </address>
           </div>
 
