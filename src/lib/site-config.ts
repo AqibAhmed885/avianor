@@ -8,17 +8,14 @@ export const siteConfig = {
     "Avionieer Engineering Services provides aircraft modifications, avionics integration, medical aviation solutions, manufacturing, repair, and test-bench engineering.",
   /** @placeholder Replace with verified production URL */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://avioineer.com",
-  /** @placeholder Replace with verified business email */
-  email: "hello@avianorengineering.com",
-  /** @placeholder Replace with verified phone number */
-  phone: "[PHONE NUMBER — PLACEHOLDER]",
-  /** @placeholder Replace with verified office address */
+  email: "aesfo97@harba-x.com",
+  phone: "+92 302 8955247",
+  landline: "051-2755595",
   address: {
-    street: "[STREET ADDRESS — PLACEHOLDER]",
-    city: "[CITY — PLACEHOLDER]",
-    province: "[PROVINCE/STATE — PLACEHOLDER]",
-    postalCode: "[POSTAL CODE — PLACEHOLDER]",
-    country: "[COUNTRY — PLACEHOLDER]",
+    full: "Office No 27, Third Floor, Faisal Shopping Plaza, Opp. GPO Saddar, Rawalpindi",
+    street: "Office No 27, Third Floor, Faisal Shopping Plaza, Opp. GPO Saddar",
+    city: "Rawalpindi",
+    country: "Pakistan",
   },
   /** @placeholder Replace with verified working hours */
   workingHours: "[WORKING HOURS — PLACEHOLDER]",

@@ -55,7 +55,7 @@ async function sendViaMock(payload: ContactPayload): Promise<ContactResult> {
   console.warn(
     "[ContactService] MOCK mode — email not sent. Configure CONTACT_EMAIL_PROVIDER=resend|sendgrid to send real emails.",
     {
-      from: "mock@avianorengineering.com",
+      from: "aesfo97@harba-x.com",
       service: payload.requestedService,
       timeframe: payload.projectTimeframe,
     },
@@ -72,9 +72,9 @@ async function sendViaMock(payload: ContactPayload): Promise<ContactResult> {
 /** Resend provider */
 async function sendViaResend(payload: ContactPayload): Promise<ContactResult> {
   const apiKey = process.env.RESEND_API_KEY;
-  const toEmail = process.env.CONTACT_TO_EMAIL;
+  const toEmail = process.env.CONTACT_TO_EMAIL ?? "aesfo97@harba-x.com";
   const fromEmail =
-    process.env.CONTACT_FROM_EMAIL ?? "noreply@avianorengineering.com";
+    process.env.CONTACT_FROM_EMAIL ?? "aesfo97@harba-x.com";
 
   if (!apiKey || !toEmail) {
     throw new Error(
@@ -116,9 +116,9 @@ async function sendViaSendGrid(
   payload: ContactPayload,
 ): Promise<ContactResult> {
   const apiKey = process.env.SENDGRID_API_KEY;
-  const toEmail = process.env.CONTACT_TO_EMAIL;
+  const toEmail = process.env.CONTACT_TO_EMAIL ?? "aesfo97@harba-x.com";
   const fromEmail =
-    process.env.CONTACT_FROM_EMAIL ?? "noreply@avianorengineering.com";
+    process.env.CONTACT_FROM_EMAIL ?? "aesfo97@harba-x.com";
 
   if (!apiKey || !toEmail) {
     throw new Error(

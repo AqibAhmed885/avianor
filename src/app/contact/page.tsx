@@ -54,22 +54,25 @@ export default function ContactPage() {
                         {siteConfig.email}
                       </a>
                     </ContactInfoItem>
-                    <ContactInfoItem icon="phone" label="Phone">
+                    <ContactInfoItem icon="phone" label="Mobile">
                       <a
-                        href={`tel:${siteConfig.phone}`}
+                        href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
                         className="text-brand-indigo hover:underline"
                       >
                         {siteConfig.phone}
                       </a>
                     </ContactInfoItem>
+                    <ContactInfoItem icon="phone" label="Landline">
+                      <a
+                        href={`tel:${siteConfig.landline.replace(/-/g, "")}`}
+                        className="text-brand-indigo hover:underline"
+                      >
+                        {siteConfig.landline}
+                      </a>
+                    </ContactInfoItem>
                     <ContactInfoItem icon="map" label="Address">
                       <address className="not-italic text-sm text-body/70">
-                        {siteConfig.address.street}
-                        <br />
-                        {siteConfig.address.city}, {siteConfig.address.province}{" "}
-                        {siteConfig.address.postalCode}
-                        <br />
-                        {siteConfig.address.country}
+                        {siteConfig.address.full}
                       </address>
                     </ContactInfoItem>
                     <ContactInfoItem icon="clock" label="Working Hours">

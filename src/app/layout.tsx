@@ -6,7 +6,8 @@ import { siteConfig } from "@/lib/site-config";
 import { buildMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Avionieer Engineering Services | Aircraft Modifications and Avionics Solutions",
+  title:
+    "Avionieer Engineering Services | Aircraft Modifications and Avionics Solutions",
   description: siteConfig.description,
   path: "",
 });
@@ -22,11 +23,28 @@ export default function RootLayout({
     name: siteConfig.name,
     url: siteConfig.url,
     description: siteConfig.description,
-    contactPoint: {
-      "@type": "ContactPoint",
-      email: siteConfig.email,
-      contactType: "customer service",
+    email: siteConfig.email,
+    telephone: siteConfig.phone,
+    logo: siteConfig.url + "/brand/logo.png",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: siteConfig.address.street,
+      addressLocality: siteConfig.address.city,
+      addressCountry: siteConfig.address.country,
     },
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        email: siteConfig.email,
+        telephone: siteConfig.phone,
+        contactType: "customer service",
+      },
+      {
+        "@type": "ContactPoint",
+        telephone: siteConfig.landline,
+        contactType: "customer service",
+      },
+    ],
   };
 
   return (
